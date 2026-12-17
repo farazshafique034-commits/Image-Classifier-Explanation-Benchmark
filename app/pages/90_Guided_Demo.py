@@ -109,7 +109,7 @@ def open_page(page: str, label: str) -> None:
         name = re.sub(r"^\d+[\s_-]*", "", path.stem)
         name = re.sub(r"[\s-]+", "_", name).casefold()
         if name in PAGE_NAMES[page]:
-            st.page_link(path.relative_to(APP).as_posix(), label=label)
+            st.page_link(path.resolve(), label=label)
             return
     st.caption(f"Open {label.removeprefix('Open ')} from the sidebar.")
 
