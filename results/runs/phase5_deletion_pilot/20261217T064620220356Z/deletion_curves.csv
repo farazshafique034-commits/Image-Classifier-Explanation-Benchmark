@@ -1,0 +1,1101 @@
+model,device,image_id,target_index,target_label,method,random_seed,mode,fill,patches_masked,fraction_masked,target_probability
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam,,deletion,development_mean_rgb,0,0.0,0.9958452582359314
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam,,deletion,development_mean_rgb,20,0.10204081632653061,0.8488806486129761
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam,,deletion,development_mean_rgb,39,0.1989795918367347,0.39165958762168884
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam,,deletion,development_mean_rgb,59,0.3010204081632653,0.20376592874526978
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam,,deletion,development_mean_rgb,78,0.3979591836734694,0.04603460803627968
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam,,deletion,development_mean_rgb,98,0.5,0.044380538165569305
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam,,deletion,development_mean_rgb,118,0.6020408163265306,0.003968040458858013
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam,,deletion,development_mean_rgb,137,0.6989795918367347,0.0005952030187472701
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam,,deletion,development_mean_rgb,157,0.8010204081632653,0.0010087208356708288
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam,,deletion,development_mean_rgb,176,0.8979591836734694,0.0001241558202309534
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam,,deletion,development_mean_rgb,196,1.0,0.00027463011792860925
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam_plus_plus,,deletion,development_mean_rgb,0,0.0,0.9958452582359314
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam_plus_plus,,deletion,development_mean_rgb,20,0.10204081632653061,0.8670237064361572
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam_plus_plus,,deletion,development_mean_rgb,39,0.1989795918367347,0.3291110396385193
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam_plus_plus,,deletion,development_mean_rgb,59,0.3010204081632653,0.17710356414318085
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam_plus_plus,,deletion,development_mean_rgb,78,0.3979591836734694,0.08749967068433762
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam_plus_plus,,deletion,development_mean_rgb,98,0.5,0.03031688928604126
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam_plus_plus,,deletion,development_mean_rgb,118,0.6020408163265306,0.02108093723654747
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam_plus_plus,,deletion,development_mean_rgb,137,0.6989795918367347,0.0007741924491710961
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam_plus_plus,,deletion,development_mean_rgb,157,0.8010204081632653,0.0005436420906335115
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam_plus_plus,,deletion,development_mean_rgb,176,0.8979591836734694,0.0001970313605852425
+resnet50,mps,e67c53a434516e1674b3,0,tench,grad_cam_plus_plus,,deletion,development_mean_rgb,196,1.0,0.00027463011792860925
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,0,0.0,0.9958452582359314
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.9593673348426819
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.9127237200737
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.002110749017447233
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,78,0.3979591836734694,3.376252834641491e-06
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,98,0.5,2.149042277466151e-09
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,118,0.6020408163265306,4.0848405546967115e-08
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,137,0.6989795918367347,3.85757736864889e-08
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,157,0.8010204081632653,2.3562935780319094e-07
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,176,0.8979591836734694,9.808591130422428e-07
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,196,1.0,0.00027463011792860925
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,0,0.0,0.9958452582359314
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.9801493287086487
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.9795036315917969
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.4712873697280884
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,78,0.3979591836734694,7.186372386058792e-07
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,98,0.5,3.8651027267633253e-08
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,118,0.6020408163265306,2.3835194440380292e-07
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,137,0.6989795918367347,5.670321101547415e-08
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,157,0.8010204081632653,4.750183393298357e-07
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,176,0.8979591836734694,1.5509385775658302e-06
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,196,1.0,0.00027463011792860925
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,0,0.0,0.9958452582359314
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.9894682765007019
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.1776430457830429
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,59,0.3010204081632653,5.11575308337342e-05
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,78,0.3979591836734694,2.0902483811369166e-05
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,98,0.5,2.176398629671894e-05
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,118,0.6020408163265306,7.293290309462463e-07
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,137,0.6989795918367347,7.962266863614786e-06
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,157,0.8010204081632653,2.2241756596486084e-06
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,176,0.8979591836734694,2.6872487524087774e-06
+resnet50,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,196,1.0,0.00027463011792860925
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam,,deletion,development_mean_rgb,0,0.0,0.9617175459861755
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam,,deletion,development_mean_rgb,20,0.10204081632653061,0.2499709129333496
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam,,deletion,development_mean_rgb,39,0.1989795918367347,8.392905147047713e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam,,deletion,development_mean_rgb,59,0.3010204081632653,0.00018796067161019892
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam,,deletion,development_mean_rgb,78,0.3979591836734694,3.153825309709646e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam,,deletion,development_mean_rgb,98,0.5,0.00011471262405393645
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam,,deletion,development_mean_rgb,118,0.6020408163265306,6.300755921984091e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam,,deletion,development_mean_rgb,137,0.6989795918367347,4.2929972551064566e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam,,deletion,development_mean_rgb,157,0.8010204081632653,5.011690518585965e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam,,deletion,development_mean_rgb,176,0.8979591836734694,4.248674667906016e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam,,deletion,development_mean_rgb,196,1.0,0.00014089928299654275
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam_plus_plus,,deletion,development_mean_rgb,0,0.0,0.9617175459861755
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam_plus_plus,,deletion,development_mean_rgb,20,0.10204081632653061,0.2499709129333496
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam_plus_plus,,deletion,development_mean_rgb,39,0.1989795918367347,5.4814983741380274e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam_plus_plus,,deletion,development_mean_rgb,59,0.3010204081632653,0.00012810566113330424
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam_plus_plus,,deletion,development_mean_rgb,78,0.3979591836734694,3.153825309709646e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam_plus_plus,,deletion,development_mean_rgb,98,0.5,3.280995224486105e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam_plus_plus,,deletion,development_mean_rgb,118,0.6020408163265306,7.294544775504619e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam_plus_plus,,deletion,development_mean_rgb,137,0.6989795918367347,0.00013186417345423251
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam_plus_plus,,deletion,development_mean_rgb,157,0.8010204081632653,4.073576565133408e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam_plus_plus,,deletion,development_mean_rgb,176,0.8979591836734694,1.0937092156382278e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,grad_cam_plus_plus,,deletion,development_mean_rgb,196,1.0,0.00014089928299654275
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,0,0.0,0.9617175459861755
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.9307845234870911
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.8540433049201965
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.2973497211933136
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.14460644125938416
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,98,0.5,0.05004878342151642
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,118,0.6020408163265306,0.008660449646413326
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,137,0.6989795918367347,0.0006234630709514022
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,157,0.8010204081632653,0.00015027752669993788
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,176,0.8979591836734694,5.2402971050469205e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,196,1.0,0.00014089928299654275
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,0,0.0,0.9617175459861755
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.9607616662979126
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.088009312748909
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.00459460262209177
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.0005067862803116441
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,98,0.5,8.817547495709732e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.00016741501167416573
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,137,0.6989795918367347,0.00013306050095707178
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,157,0.8010204081632653,0.0001657232642173767
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,176,0.8979591836734694,3.5238244890933856e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,196,1.0,0.00014089928299654275
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,0,0.0,0.9617175459861755
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.9258899092674255
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.21078354120254517
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.015722719952464104
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.0056471689604222775
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,98,0.5,0.0007896270835772157
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,118,0.6020408163265306,0.0018752125324681401
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,137,0.6989795918367347,0.00081803766079247
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.00040812065708450973
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,176,0.8979591836734694,7.431065023411065e-05
+resnet50,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,196,1.0,0.00014089928299654275
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam,,deletion,development_mean_rgb,0,0.0,0.44082263112068176
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam,,deletion,development_mean_rgb,20,0.10204081632653061,0.1799054741859436
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam,,deletion,development_mean_rgb,39,0.1989795918367347,0.012145251035690308
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam,,deletion,development_mean_rgb,59,0.3010204081632653,0.00090998929226771
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam,,deletion,development_mean_rgb,78,0.3979591836734694,0.0002312369178980589
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam,,deletion,development_mean_rgb,98,0.5,0.00012387710739858449
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam,,deletion,development_mean_rgb,118,0.6020408163265306,0.00037881542812101543
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam,,deletion,development_mean_rgb,137,0.6989795918367347,0.0004361201426945627
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam,,deletion,development_mean_rgb,157,0.8010204081632653,0.0005505612352862954
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam,,deletion,development_mean_rgb,176,0.8979591836734694,0.0019242221023887396
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam,,deletion,development_mean_rgb,196,1.0,0.0017716343281790614
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam_plus_plus,,deletion,development_mean_rgb,0,0.0,0.44082263112068176
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam_plus_plus,,deletion,development_mean_rgb,20,0.10204081632653061,0.2457391321659088
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam_plus_plus,,deletion,development_mean_rgb,39,0.1989795918367347,0.011972269974648952
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam_plus_plus,,deletion,development_mean_rgb,59,0.3010204081632653,0.0010096257319673896
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam_plus_plus,,deletion,development_mean_rgb,78,0.3979591836734694,0.0005326212267391384
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam_plus_plus,,deletion,development_mean_rgb,98,0.5,0.0002498930261936039
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam_plus_plus,,deletion,development_mean_rgb,118,0.6020408163265306,0.0006298070074990392
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam_plus_plus,,deletion,development_mean_rgb,137,0.6989795918367347,0.00015244290989357978
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam_plus_plus,,deletion,development_mean_rgb,157,0.8010204081632653,0.0005318366456776857
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam_plus_plus,,deletion,development_mean_rgb,176,0.8979591836734694,0.0005115555832162499
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,grad_cam_plus_plus,,deletion,development_mean_rgb,196,1.0,0.0017716343281790614
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,375,deletion,development_mean_rgb,0,0.0,0.44082263112068176
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.27017125487327576
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.015764854848384857
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,375,deletion,development_mean_rgb,59,0.3010204081632653,2.2177118808031082e-05
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,375,deletion,development_mean_rgb,78,0.3979591836734694,5.579547490697223e-08
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,375,deletion,development_mean_rgb,98,0.5,2.843123638740508e-07
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,375,deletion,development_mean_rgb,118,0.6020408163265306,3.40135457577162e-08
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,375,deletion,development_mean_rgb,137,0.6989795918367347,2.0514640652891103e-08
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,375,deletion,development_mean_rgb,157,0.8010204081632653,7.5542766353464685e-06
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.00033240774064324796
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,375,deletion,development_mean_rgb,196,1.0,0.0017716343281790614
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,376,deletion,development_mean_rgb,0,0.0,0.44082263112068176
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.2819117605686188
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.05010256543755531
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.0003958370944019407
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,376,deletion,development_mean_rgb,78,0.3979591836734694,2.777555891952943e-06
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,376,deletion,development_mean_rgb,98,0.5,2.058809968730202e-06
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,376,deletion,development_mean_rgb,118,0.6020408163265306,1.2210181239424855e-06
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,376,deletion,development_mean_rgb,137,0.6989795918367347,1.0511068637697463e-07
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,376,deletion,development_mean_rgb,157,0.8010204081632653,8.701466924776469e-08
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,376,deletion,development_mean_rgb,176,0.8979591836734694,8.565579264541157e-06
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,376,deletion,development_mean_rgb,196,1.0,0.0017716343281790614
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,377,deletion,development_mean_rgb,0,0.0,0.44082263112068176
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.13824477791786194
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.019290080294013023
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.0001523487881058827
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,377,deletion,development_mean_rgb,78,0.3979591836734694,1.802539145501214e-06
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,377,deletion,development_mean_rgb,98,0.5,1.97372446564259e-06
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,377,deletion,development_mean_rgb,118,0.6020408163265306,6.972424557716295e-07
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,377,deletion,development_mean_rgb,137,0.6989795918367347,4.920256742479978e-06
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,377,deletion,development_mean_rgb,157,0.8010204081632653,5.018432057113387e-05
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.00029713427647948265
+resnet50,mps,15fa05b10e3a392cb175,482,cassette player,random,377,deletion,development_mean_rgb,196,1.0,0.0017716343281790614
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam,,deletion,development_mean_rgb,0,0.0,0.9991621971130371
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam,,deletion,development_mean_rgb,20,0.10204081632653061,0.2927604615688324
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam,,deletion,development_mean_rgb,39,0.1989795918367347,0.05655756592750549
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam,,deletion,development_mean_rgb,59,0.3010204081632653,0.030867086723446846
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam,,deletion,development_mean_rgb,78,0.3979591836734694,0.061029355973005295
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam,,deletion,development_mean_rgb,98,0.5,0.036862075328826904
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam,,deletion,development_mean_rgb,118,0.6020408163265306,0.008103367872536182
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam,,deletion,development_mean_rgb,137,0.6989795918367347,0.0034552959259599447
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam,,deletion,development_mean_rgb,157,0.8010204081632653,0.0010338150896131992
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam,,deletion,development_mean_rgb,176,0.8979591836734694,0.0014798527117818594
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam,,deletion,development_mean_rgb,196,1.0,0.003233793657273054
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam_plus_plus,,deletion,development_mean_rgb,0,0.0,0.9991621971130371
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam_plus_plus,,deletion,development_mean_rgb,20,0.10204081632653061,0.3779130280017853
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam_plus_plus,,deletion,development_mean_rgb,39,0.1989795918367347,0.05655756592750549
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam_plus_plus,,deletion,development_mean_rgb,59,0.3010204081632653,0.030867086723446846
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam_plus_plus,,deletion,development_mean_rgb,78,0.3979591836734694,0.045811958611011505
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam_plus_plus,,deletion,development_mean_rgb,98,0.5,0.03208834305405617
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam_plus_plus,,deletion,development_mean_rgb,118,0.6020408163265306,0.004262048285454512
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam_plus_plus,,deletion,development_mean_rgb,137,0.6989795918367347,0.0033267424441874027
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam_plus_plus,,deletion,development_mean_rgb,157,0.8010204081632653,0.0007897162577137351
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam_plus_plus,,deletion,development_mean_rgb,176,0.8979591836734694,0.00025646734866313636
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,grad_cam_plus_plus,,deletion,development_mean_rgb,196,1.0,0.003233793657273054
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,0,0.0,0.9991621971130371
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.6054386496543884
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.023750586435198784
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.00045239526662044227
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.00017501837282907218
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,98,0.5,5.426456482382491e-05
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,118,0.6020408163265306,3.8764650525990874e-05
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,137,0.6989795918367347,4.7711280785733834e-05
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,157,0.8010204081632653,8.146014442900196e-05
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,176,0.8979591836734694,7.869867113186046e-05
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,196,1.0,0.003233793657273054
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,0,0.0,0.9991621971130371
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.5390884280204773
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.004624997731298208
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.0005773492739535868
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.00027233309810981154
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,98,0.5,0.0001991260942304507
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.00012808684550691396
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,137,0.6989795918367347,7.384728087345138e-05
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,157,0.8010204081632653,6.581574416486546e-05
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,176,0.8979591836734694,4.496873589232564e-05
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,196,1.0,0.003233793657273054
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,0,0.0,0.9991621971130371
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.98834627866745
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.7379841804504395
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.21237149834632874
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.0006737171788699925
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,98,0.5,2.5896528313751332e-05
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,118,0.6020408163265306,2.5597553758416325e-05
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,137,0.6989795918367347,3.5051660233875737e-05
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.00010468956315889955
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,176,0.8979591836734694,5.5005421017995104e-05
+resnet50,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,196,1.0,0.003233793657273054
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam,,deletion,development_mean_rgb,0,0.0,0.6567076444625854
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam,,deletion,development_mean_rgb,20,0.10204081632653061,0.41878756880760193
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam,,deletion,development_mean_rgb,39,0.1989795918367347,0.5799309015274048
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam,,deletion,development_mean_rgb,59,0.3010204081632653,0.24815276265144348
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam,,deletion,development_mean_rgb,78,0.3979591836734694,0.23724783957004547
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam,,deletion,development_mean_rgb,98,0.5,0.1779266744852066
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam,,deletion,development_mean_rgb,118,0.6020408163265306,0.007573808077722788
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam,,deletion,development_mean_rgb,137,0.6989795918367347,0.01702664978802204
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam,,deletion,development_mean_rgb,157,0.8010204081632653,0.05315111577510834
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam,,deletion,development_mean_rgb,176,0.8979591836734694,0.0046307058073580265
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam,,deletion,development_mean_rgb,196,1.0,0.00013367744395509362
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam_plus_plus,,deletion,development_mean_rgb,0,0.0,0.6567076444625854
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam_plus_plus,,deletion,development_mean_rgb,20,0.10204081632653061,0.41728174686431885
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam_plus_plus,,deletion,development_mean_rgb,39,0.1989795918367347,0.5131270289421082
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam_plus_plus,,deletion,development_mean_rgb,59,0.3010204081632653,0.24152646958827972
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam_plus_plus,,deletion,development_mean_rgb,78,0.3979591836734694,0.39132586121559143
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam_plus_plus,,deletion,development_mean_rgb,98,0.5,0.21662020683288574
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam_plus_plus,,deletion,development_mean_rgb,118,0.6020408163265306,0.06261350959539413
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam_plus_plus,,deletion,development_mean_rgb,137,0.6989795918367347,0.11061227321624756
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam_plus_plus,,deletion,development_mean_rgb,157,0.8010204081632653,0.05315111577510834
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam_plus_plus,,deletion,development_mean_rgb,176,0.8979591836734694,0.0030030724592506886
+resnet50,mps,1ccb84f972109d50d7a7,497,church,grad_cam_plus_plus,,deletion,development_mean_rgb,196,1.0,0.00013367744395509362
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,0,0.0,0.6567076444625854
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.25800347328186035
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.004980218131095171
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,59,0.3010204081632653,5.659238013322465e-05
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,78,0.3979591836734694,5.641057214234024e-06
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,98,0.5,7.090418989719183e-07
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,118,0.6020408163265306,4.414404486396961e-07
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,137,0.6989795918367347,1.349519607174443e-07
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,157,0.8010204081632653,1.7432098786684946e-07
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,176,0.8979591836734694,1.704582609818317e-05
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,196,1.0,0.00013367744395509362
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,0,0.0,0.6567076444625854
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.03864327073097229
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.010218660347163677
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.0006581397028639913
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,78,0.3979591836734694,5.503193460754119e-05
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,98,0.5,6.453045898524579e-06
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,118,0.6020408163265306,6.419457349693403e-06
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,137,0.6989795918367347,5.931700343353441e-06
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,157,0.8010204081632653,6.916222446307074e-06
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,176,0.8979591836734694,4.075499236932956e-05
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,196,1.0,0.00013367744395509362
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,0,0.0,0.6567076444625854
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.35982224345207214
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.0246751569211483
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.0002333025331608951
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.0001471549621783197
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,98,0.5,0.00010932454460998997
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,118,0.6020408163265306,2.417287942080293e-05
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,137,0.6989795918367347,4.316905688028783e-06
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,157,0.8010204081632653,3.6408375763130607e-06
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,176,0.8979591836734694,3.5648190532810986e-05
+resnet50,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,196,1.0,0.00013367744395509362
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam,,deletion,development_mean_rgb,0,0.0,0.9839460253715515
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam,,deletion,development_mean_rgb,20,0.10204081632653061,0.6970378756523132
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam,,deletion,development_mean_rgb,39,0.1989795918367347,0.1212298721075058
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam,,deletion,development_mean_rgb,59,0.3010204081632653,0.15949372947216034
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam,,deletion,development_mean_rgb,78,0.3979591836734694,0.006771936547011137
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam,,deletion,development_mean_rgb,98,0.5,0.0008889720193110406
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam,,deletion,development_mean_rgb,118,0.6020408163265306,0.0001936823537107557
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam,,deletion,development_mean_rgb,137,0.6989795918367347,5.1760282076429576e-05
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam,,deletion,development_mean_rgb,157,0.8010204081632653,2.1630570699926466e-05
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam,,deletion,development_mean_rgb,176,0.8979591836734694,8.45402100821957e-05
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam,,deletion,development_mean_rgb,196,1.0,0.00046747486339882016
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam_plus_plus,,deletion,development_mean_rgb,0,0.0,0.9839460253715515
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam_plus_plus,,deletion,development_mean_rgb,20,0.10204081632653061,0.9047726988792419
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam_plus_plus,,deletion,development_mean_rgb,39,0.1989795918367347,0.3223418593406677
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam_plus_plus,,deletion,development_mean_rgb,59,0.3010204081632653,0.24408264458179474
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam_plus_plus,,deletion,development_mean_rgb,78,0.3979591836734694,0.0024919752031564713
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam_plus_plus,,deletion,development_mean_rgb,98,0.5,0.00013828306691721082
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam_plus_plus,,deletion,development_mean_rgb,118,0.6020408163265306,0.00027324166148900986
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam_plus_plus,,deletion,development_mean_rgb,137,0.6989795918367347,6.912550452398136e-05
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam_plus_plus,,deletion,development_mean_rgb,157,0.8010204081632653,5.692234935850138e-06
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam_plus_plus,,deletion,development_mean_rgb,176,0.8979591836734694,9.146665979642421e-05
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,grad_cam_plus_plus,,deletion,development_mean_rgb,196,1.0,0.00046747486339882016
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,0,0.0,0.9839460253715515
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.9711394309997559
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.676846444606781
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.006366203539073467
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.00046547781676054
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,98,0.5,0.0002622337487991899
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,118,0.6020408163265306,0.00024746544659137726
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,137,0.6989795918367347,0.00019833247642964125
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,157,0.8010204081632653,7.149426528485492e-05
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,176,0.8979591836734694,3.348899554111995e-05
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,196,1.0,0.00046747486339882016
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,0,0.0,0.9839460253715515
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.9931415915489197
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.35423755645751953
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.031895916908979416
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.0009825854795053601
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,98,0.5,0.0008652203832753003
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.00016449276881758124
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,137,0.6989795918367347,4.828870078199543e-05
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,157,0.8010204081632653,1.872755092335865e-05
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,176,0.8979591836734694,3.645862307166681e-05
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,196,1.0,0.00046747486339882016
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,0,0.0,0.9839460253715515
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.9927016496658325
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.7989929914474487
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.12173167616128922
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.005002475343644619
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,98,0.5,0.0010799564188346267
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,118,0.6020408163265306,0.0001569314335938543
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,137,0.6989795918367347,7.535305485362187e-05
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.00010868647223105654
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.0001377558073727414
+resnet50,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,196,1.0,0.00046747486339882016
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam,,deletion,development_mean_rgb,0,0.0,0.9999345541000366
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam,,deletion,development_mean_rgb,20,0.10204081632653061,0.9709741473197937
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam,,deletion,development_mean_rgb,39,0.1989795918367347,0.8502917885780334
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam,,deletion,development_mean_rgb,59,0.3010204081632653,0.15069982409477234
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam,,deletion,development_mean_rgb,78,0.3979591836734694,0.06895414739847183
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam,,deletion,development_mean_rgb,98,0.5,0.27495792508125305
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam,,deletion,development_mean_rgb,118,0.6020408163265306,0.04672221466898918
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam,,deletion,development_mean_rgb,137,0.6989795918367347,0.0023617984261363745
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam,,deletion,development_mean_rgb,157,0.8010204081632653,0.0004907307447865605
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam,,deletion,development_mean_rgb,176,0.8979591836734694,0.00021524206385947764
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam,,deletion,development_mean_rgb,196,1.0,0.00018538364383857697
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam_plus_plus,,deletion,development_mean_rgb,0,0.0,0.9999345541000366
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam_plus_plus,,deletion,development_mean_rgb,20,0.10204081632653061,0.9707382917404175
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam_plus_plus,,deletion,development_mean_rgb,39,0.1989795918367347,0.7648095488548279
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam_plus_plus,,deletion,development_mean_rgb,59,0.3010204081632653,0.15069982409477234
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam_plus_plus,,deletion,development_mean_rgb,78,0.3979591836734694,0.052647095173597336
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam_plus_plus,,deletion,development_mean_rgb,98,0.5,0.3160097002983093
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam_plus_plus,,deletion,development_mean_rgb,118,0.6020408163265306,0.01943410374224186
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam_plus_plus,,deletion,development_mean_rgb,137,0.6989795918367347,0.010418685153126717
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam_plus_plus,,deletion,development_mean_rgb,157,0.8010204081632653,0.0004907307447865605
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam_plus_plus,,deletion,development_mean_rgb,176,0.8979591836734694,0.0006199947674758732
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,grad_cam_plus_plus,,deletion,development_mean_rgb,196,1.0,0.00018538364383857697
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,0,0.0,0.9999345541000366
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.9962550401687622
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.9032341241836548
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.10759333521127701
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.0019755722023546696
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,98,0.5,7.107439887477085e-05
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,118,0.6020408163265306,3.8430331187555566e-05
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,137,0.6989795918367347,5.531012448045658e-07
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,157,0.8010204081632653,2.0933322957716882e-05
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.00010161343379877508
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,196,1.0,0.00018538364383857697
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,0,0.0,0.9999345541000366
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.9995716214179993
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.9481794238090515
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.056520406156778336
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.012297614477574825
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,98,0.5,0.0007633913774043322
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.00015809501928742975
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,137,0.6989795918367347,1.2035920008202083e-05
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,157,0.8010204081632653,1.8154943973058835e-05
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,176,0.8979591836734694,9.339079042547382e-06
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,196,1.0,0.00018538364383857697
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,0,0.0,0.9999345541000366
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.9996664524078369
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.9738729000091553
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.8348550796508789
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.032345302402973175
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,98,0.5,0.008019773289561272
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,118,0.6020408163265306,5.125616371515207e-05
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,137,0.6989795918367347,5.246138243819587e-05
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,157,0.8010204081632653,8.787042133917566e-06
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,176,0.8979591836734694,4.0568873373558745e-05
+resnet50,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,196,1.0,0.00018538364383857697
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam,,deletion,development_mean_rgb,0,0.0,0.9998296499252319
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam,,deletion,development_mean_rgb,20,0.10204081632653061,0.6123639941215515
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam,,deletion,development_mean_rgb,39,0.1989795918367347,0.2266867309808731
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam,,deletion,development_mean_rgb,59,0.3010204081632653,0.0274032112210989
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam,,deletion,development_mean_rgb,78,0.3979591836734694,0.02103806473314762
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam,,deletion,development_mean_rgb,98,0.5,0.029306966811418533
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam,,deletion,development_mean_rgb,118,0.6020408163265306,0.06637285649776459
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam,,deletion,development_mean_rgb,137,0.6989795918367347,0.03475026413798332
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam,,deletion,development_mean_rgb,157,0.8010204081632653,0.012600399553775787
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam,,deletion,development_mean_rgb,176,0.8979591836734694,0.0011163029121235013
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam,,deletion,development_mean_rgb,196,1.0,0.00011646195343928412
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam_plus_plus,,deletion,development_mean_rgb,0,0.0,0.9998296499252319
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam_plus_plus,,deletion,development_mean_rgb,20,0.10204081632653061,0.8132297396659851
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam_plus_plus,,deletion,development_mean_rgb,39,0.1989795918367347,0.23114904761314392
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam_plus_plus,,deletion,development_mean_rgb,59,0.3010204081632653,0.010890895500779152
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam_plus_plus,,deletion,development_mean_rgb,78,0.3979591836734694,0.048869796097278595
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam_plus_plus,,deletion,development_mean_rgb,98,0.5,0.10794124007225037
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam_plus_plus,,deletion,development_mean_rgb,118,0.6020408163265306,0.01109304465353489
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam_plus_plus,,deletion,development_mean_rgb,137,0.6989795918367347,0.06138186529278755
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam_plus_plus,,deletion,development_mean_rgb,157,0.8010204081632653,0.0049878922291100025
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam_plus_plus,,deletion,development_mean_rgb,176,0.8979591836734694,0.0027453205548226833
+resnet50,mps,bead155b78016141b5c9,571,gas pump,grad_cam_plus_plus,,deletion,development_mean_rgb,196,1.0,0.00011646195343928412
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,0,0.0,0.9998296499252319
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.9962272644042969
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.37637463212013245
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.0010182810947299004
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.0002743318327702582
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,98,0.5,2.7419453090260504e-06
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,118,0.6020408163265306,7.061279120534891e-06
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,137,0.6989795918367347,4.667369921662612e-06
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,157,0.8010204081632653,1.6113113815663382e-05
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,176,0.8979591836734694,5.940264236414805e-05
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,196,1.0,0.00011646195343928412
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,0,0.0,0.9998296499252319
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.9991167187690735
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.3795236349105835
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.0026509056333452463
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,78,0.3979591836734694,7.1287995524471626e-06
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,98,0.5,3.1043730359670008e-06
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,118,0.6020408163265306,1.6991945813060738e-05
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,137,0.6989795918367347,2.649419684530585e-06
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,157,0.8010204081632653,1.3653506357513834e-05
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,176,0.8979591836734694,0.00018158431339543313
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,196,1.0,0.00011646195343928412
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,0,0.0,0.9998296499252319
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.9884627461433411
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.012218966148793697
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.0002191173698520288
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,78,0.3979591836734694,1.1795407317549689e-06
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,98,0.5,1.959993824129924e-06
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,118,0.6020408163265306,3.744979153452732e-07
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,137,0.6989795918367347,5.894630248803878e-06
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,157,0.8010204081632653,3.9231334085343406e-05
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.0012931878445670009
+resnet50,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,196,1.0,0.00011646195343928412
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam,,deletion,development_mean_rgb,0,0.0,0.9906400442123413
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam,,deletion,development_mean_rgb,20,0.10204081632653061,0.661226212978363
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam,,deletion,development_mean_rgb,39,0.1989795918367347,0.09541254490613937
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam,,deletion,development_mean_rgb,59,0.3010204081632653,0.14567960798740387
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam,,deletion,development_mean_rgb,78,0.3979591836734694,0.0036317743360996246
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam,,deletion,development_mean_rgb,98,0.5,0.0005634100525639951
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam,,deletion,development_mean_rgb,118,0.6020408163265306,0.0011001469101756811
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam,,deletion,development_mean_rgb,137,0.6989795918367347,0.00023991326452232897
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam,,deletion,development_mean_rgb,157,0.8010204081632653,7.827734225429595e-05
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam,,deletion,development_mean_rgb,176,0.8979591836734694,0.000341643433785066
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam,,deletion,development_mean_rgb,196,1.0,0.002466159174218774
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam_plus_plus,,deletion,development_mean_rgb,0,0.0,0.9906400442123413
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam_plus_plus,,deletion,development_mean_rgb,20,0.10204081632653061,0.7788336873054504
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam_plus_plus,,deletion,development_mean_rgb,39,0.1989795918367347,0.21322178840637207
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam_plus_plus,,deletion,development_mean_rgb,59,0.3010204081632653,0.18726766109466553
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam_plus_plus,,deletion,development_mean_rgb,78,0.3979591836734694,0.004988520871847868
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam_plus_plus,,deletion,development_mean_rgb,98,0.5,0.0006327709998004138
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam_plus_plus,,deletion,development_mean_rgb,118,0.6020408163265306,0.0008051032782532275
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam_plus_plus,,deletion,development_mean_rgb,137,0.6989795918367347,0.00023991326452232897
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam_plus_plus,,deletion,development_mean_rgb,157,0.8010204081632653,0.00016899184265639633
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam_plus_plus,,deletion,development_mean_rgb,176,0.8979591836734694,0.00013831316027790308
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,grad_cam_plus_plus,,deletion,development_mean_rgb,196,1.0,0.002466159174218774
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,0,0.0,0.9906400442123413
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.037062838673591614
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.051776643842458725
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.03411216661334038
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.00020159572886768728
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,98,0.5,8.883794362191111e-05
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,118,0.6020408163265306,5.0616821681614965e-05
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,137,0.6989795918367347,1.1387586710043252e-05
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,157,0.8010204081632653,2.5454250135226175e-05
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.00020622058946173638
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,196,1.0,0.002466159174218774
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,0,0.0,0.9906400442123413
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.9932229518890381
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.9633280038833618
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.05612065643072128
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.0013039185432717204
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,98,0.5,0.0049149999395012856
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.00017971426132135093
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,137,0.6989795918367347,0.00019580073421820998
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,157,0.8010204081632653,0.0004251115024089813
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,176,0.8979591836734694,0.0005765763926319778
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,196,1.0,0.002466159174218774
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,0,0.0,0.9906400442123413
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.9933475852012634
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.9770343899726868
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.15748442709445953
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.7027617692947388
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,98,0.5,0.0024722216185182333
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,118,0.6020408163265306,0.00013400556053966284
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,137,0.6989795918367347,0.0002828934520948678
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.00015734815679024905
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.00022109576093498617
+resnet50,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,196,1.0,0.002466159174218774
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam,,deletion,development_mean_rgb,0,0.0,0.9480147361755371
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam,,deletion,development_mean_rgb,20,0.10204081632653061,0.007189740892499685
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam,,deletion,development_mean_rgb,39,0.1989795918367347,0.002675204537808895
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam,,deletion,development_mean_rgb,59,0.3010204081632653,0.003950100392103195
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam,,deletion,development_mean_rgb,78,0.3979591836734694,0.0009319304372183979
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam,,deletion,development_mean_rgb,98,0.5,0.0003638015186879784
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam,,deletion,development_mean_rgb,118,0.6020408163265306,0.0003673752653412521
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam,,deletion,development_mean_rgb,137,0.6989795918367347,0.0013026619562879205
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam,,deletion,development_mean_rgb,157,0.8010204081632653,0.0007976623019203544
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam,,deletion,development_mean_rgb,176,0.8979591836734694,0.0009343837737105787
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam,,deletion,development_mean_rgb,196,1.0,0.0015940057346597314
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam_plus_plus,,deletion,development_mean_rgb,0,0.0,0.9480147361755371
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam_plus_plus,,deletion,development_mean_rgb,20,0.10204081632653061,0.003833518363535404
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam_plus_plus,,deletion,development_mean_rgb,39,0.1989795918367347,0.006992881651967764
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam_plus_plus,,deletion,development_mean_rgb,59,0.3010204081632653,0.0040002427995204926
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam_plus_plus,,deletion,development_mean_rgb,78,0.3979591836734694,0.0008528486941941082
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam_plus_plus,,deletion,development_mean_rgb,98,0.5,0.0005599709111265838
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam_plus_plus,,deletion,development_mean_rgb,118,0.6020408163265306,0.0007241179700940847
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam_plus_plus,,deletion,development_mean_rgb,137,0.6989795918367347,0.0010098349303007126
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam_plus_plus,,deletion,development_mean_rgb,157,0.8010204081632653,0.0008374321041628718
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam_plus_plus,,deletion,development_mean_rgb,176,0.8979591836734694,0.0009343837737105787
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,grad_cam_plus_plus,,deletion,development_mean_rgb,196,1.0,0.0015940057346597314
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,0,0.0,0.9480147361755371
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.05702177807688713
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.00020340440096333623
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,59,0.3010204081632653,8.335338498000056e-05
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,78,0.3979591836734694,2.3123262508306652e-05
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,98,0.5,1.3229141586634796e-05
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,118,0.6020408163265306,9.149062861979473e-06
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,137,0.6989795918367347,3.386138632777147e-05
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,157,0.8010204081632653,7.570783054688945e-05
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.00010337871935917065
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,196,1.0,0.0015940057346597314
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,0,0.0,0.9480147361755371
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.007760058622807264
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.0006170965498313308
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,59,0.3010204081632653,3.8943653635215014e-05
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,78,0.3979591836734694,6.2619969867228065e-06
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,98,0.5,8.18663556856336e-06
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,118,0.6020408163265306,1.606013574928511e-05
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,137,0.6989795918367347,1.7021306121023372e-05
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,157,0.8010204081632653,6.422764272429049e-05
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,176,0.8979591836734694,0.0004425601218827069
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,196,1.0,0.0015940057346597314
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,0,0.0,0.9480147361755371
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.05733836442232132
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,39,0.1989795918367347,5.913105633226223e-05
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,59,0.3010204081632653,1.0032609907284495e-06
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,78,0.3979591836734694,3.3375176826666575e-06
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,98,0.5,7.447624284395715e-06
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,118,0.6020408163265306,1.0812531400006264e-05
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,137,0.6989795918367347,1.9675739167723805e-05
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.00011957808601437137
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.0002661695471033454
+resnet50,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,196,1.0,0.0015940057346597314
+deit_small,mps,e67c53a434516e1674b3,0,tench,raw_attention,,deletion,development_mean_rgb,0,0.0,0.8882872462272644
+deit_small,mps,e67c53a434516e1674b3,0,tench,raw_attention,,deletion,development_mean_rgb,20,0.10204081632653061,0.8339318633079529
+deit_small,mps,e67c53a434516e1674b3,0,tench,raw_attention,,deletion,development_mean_rgb,39,0.1989795918367347,0.6240764856338501
+deit_small,mps,e67c53a434516e1674b3,0,tench,raw_attention,,deletion,development_mean_rgb,59,0.3010204081632653,0.6545054316520691
+deit_small,mps,e67c53a434516e1674b3,0,tench,raw_attention,,deletion,development_mean_rgb,78,0.3979591836734694,0.8042301535606384
+deit_small,mps,e67c53a434516e1674b3,0,tench,raw_attention,,deletion,development_mean_rgb,98,0.5,0.8022781014442444
+deit_small,mps,e67c53a434516e1674b3,0,tench,raw_attention,,deletion,development_mean_rgb,118,0.6020408163265306,0.8124364018440247
+deit_small,mps,e67c53a434516e1674b3,0,tench,raw_attention,,deletion,development_mean_rgb,137,0.6989795918367347,0.6815007328987122
+deit_small,mps,e67c53a434516e1674b3,0,tench,raw_attention,,deletion,development_mean_rgb,157,0.8010204081632653,0.4411006271839142
+deit_small,mps,e67c53a434516e1674b3,0,tench,raw_attention,,deletion,development_mean_rgb,176,0.8979591836734694,0.00793672539293766
+deit_small,mps,e67c53a434516e1674b3,0,tench,raw_attention,,deletion,development_mean_rgb,196,1.0,0.0007115640910342336
+deit_small,mps,e67c53a434516e1674b3,0,tench,attention_rollout,,deletion,development_mean_rgb,0,0.0,0.8882872462272644
+deit_small,mps,e67c53a434516e1674b3,0,tench,attention_rollout,,deletion,development_mean_rgb,20,0.10204081632653061,0.8430540561676025
+deit_small,mps,e67c53a434516e1674b3,0,tench,attention_rollout,,deletion,development_mean_rgb,39,0.1989795918367347,0.839331328868866
+deit_small,mps,e67c53a434516e1674b3,0,tench,attention_rollout,,deletion,development_mean_rgb,59,0.3010204081632653,0.8503775596618652
+deit_small,mps,e67c53a434516e1674b3,0,tench,attention_rollout,,deletion,development_mean_rgb,78,0.3979591836734694,0.8088023066520691
+deit_small,mps,e67c53a434516e1674b3,0,tench,attention_rollout,,deletion,development_mean_rgb,98,0.5,0.8179193139076233
+deit_small,mps,e67c53a434516e1674b3,0,tench,attention_rollout,,deletion,development_mean_rgb,118,0.6020408163265306,0.7179870009422302
+deit_small,mps,e67c53a434516e1674b3,0,tench,attention_rollout,,deletion,development_mean_rgb,137,0.6989795918367347,0.5807957053184509
+deit_small,mps,e67c53a434516e1674b3,0,tench,attention_rollout,,deletion,development_mean_rgb,157,0.8010204081632653,0.016362018883228302
+deit_small,mps,e67c53a434516e1674b3,0,tench,attention_rollout,,deletion,development_mean_rgb,176,0.8979591836734694,0.0035377335734665394
+deit_small,mps,e67c53a434516e1674b3,0,tench,attention_rollout,,deletion,development_mean_rgb,196,1.0,0.0007115640910342336
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,0,0.0,0.8882872462272644
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.8421884775161743
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.8334280252456665
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.7958308458328247
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.8262836337089539
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,98,0.5,0.8527761697769165
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,118,0.6020408163265306,0.8615488409996033
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,137,0.6989795918367347,0.8518760800361633
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,157,0.8010204081632653,0.4907403886318207
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.3551114797592163
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,375,deletion,development_mean_rgb,196,1.0,0.0007115640910342336
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,0,0.0,0.8882872462272644
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.8511912226676941
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.8264661431312561
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.8286232948303223
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.8450561761856079
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,98,0.5,0.8543850779533386
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.8401845693588257
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,137,0.6989795918367347,0.8353781700134277
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,157,0.8010204081632653,0.830902099609375
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,176,0.8979591836734694,0.6741491556167603
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,376,deletion,development_mean_rgb,196,1.0,0.0007115640910342336
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,0,0.0,0.8882872462272644
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.8322508931159973
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.777523398399353
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.837500274181366
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.862655520439148
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,98,0.5,0.8665260076522827
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,118,0.6020408163265306,0.8402358293533325
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,137,0.6989795918367347,0.8037562370300293
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.7837809324264526
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.5822641253471375
+deit_small,mps,e67c53a434516e1674b3,0,tench,random,377,deletion,development_mean_rgb,196,1.0,0.0007115640910342336
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,raw_attention,,deletion,development_mean_rgb,0,0.0,0.732198178768158
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,raw_attention,,deletion,development_mean_rgb,20,0.10204081632653061,0.5767300128936768
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,raw_attention,,deletion,development_mean_rgb,39,0.1989795918367347,0.11898117512464523
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,raw_attention,,deletion,development_mean_rgb,59,0.3010204081632653,0.01255120150744915
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,raw_attention,,deletion,development_mean_rgb,78,0.3979591836734694,0.003430725075304508
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,raw_attention,,deletion,development_mean_rgb,98,0.5,0.0017993329092860222
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,raw_attention,,deletion,development_mean_rgb,118,0.6020408163265306,0.001387415686622262
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,raw_attention,,deletion,development_mean_rgb,137,0.6989795918367347,0.0010421066544950008
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,raw_attention,,deletion,development_mean_rgb,157,0.8010204081632653,0.0015119215240702033
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,raw_attention,,deletion,development_mean_rgb,176,0.8979591836734694,0.0008156817057169974
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,raw_attention,,deletion,development_mean_rgb,196,1.0,0.0009555764263495803
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,attention_rollout,,deletion,development_mean_rgb,0,0.0,0.732198178768158
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,attention_rollout,,deletion,development_mean_rgb,20,0.10204081632653061,0.5163060426712036
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,attention_rollout,,deletion,development_mean_rgb,39,0.1989795918367347,0.11197392642498016
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,attention_rollout,,deletion,development_mean_rgb,59,0.3010204081632653,0.02156011387705803
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,attention_rollout,,deletion,development_mean_rgb,78,0.3979591836734694,0.0017535188235342503
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,attention_rollout,,deletion,development_mean_rgb,98,0.5,0.0012914283433929086
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,attention_rollout,,deletion,development_mean_rgb,118,0.6020408163265306,0.0008532071369700134
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,attention_rollout,,deletion,development_mean_rgb,137,0.6989795918367347,0.0004354678385425359
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,attention_rollout,,deletion,development_mean_rgb,157,0.8010204081632653,0.0003956044383812696
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,attention_rollout,,deletion,development_mean_rgb,176,0.8979591836734694,0.0002103285660268739
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,attention_rollout,,deletion,development_mean_rgb,196,1.0,0.0009555764263495803
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,0,0.0,0.732198178768158
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.5095245242118835
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.42515653371810913
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.3409481644630432
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.3405053913593292
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,98,0.5,0.368978351354599
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,118,0.6020408163265306,0.2668093144893646
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,137,0.6989795918367347,0.2170938104391098
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,157,0.8010204081632653,0.017997225746512413
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.005970701575279236
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,375,deletion,development_mean_rgb,196,1.0,0.0009555764263495803
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,0,0.0,0.732198178768158
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.4754105508327484
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.368262380361557
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.33682548999786377
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.4595963656902313
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,98,0.5,0.3071518540382385
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.20144422352313995
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,137,0.6989795918367347,0.10883168876171112
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,157,0.8010204081632653,0.008698269724845886
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,176,0.8979591836734694,0.002175962785258889
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,376,deletion,development_mean_rgb,196,1.0,0.0009555764263495803
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,0,0.0,0.732198178768158
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.542314887046814
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.25296884775161743
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.14002664387226105
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.11350523680448532
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,98,0.5,0.06414690613746643
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,118,0.6020408163265306,0.05984978377819061
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,137,0.6989795918367347,0.02259042300283909
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.0019294088706374168
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.001620820490643382
+deit_small,mps,21b22e5c6d2886fc23da,217,English springer,random,377,deletion,development_mean_rgb,196,1.0,0.0009555764263495803
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,raw_attention,,deletion,development_mean_rgb,0,0.0,0.24521508812904358
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,raw_attention,,deletion,development_mean_rgb,20,0.10204081632653061,0.3283526599407196
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,raw_attention,,deletion,development_mean_rgb,39,0.1989795918367347,0.2767599821090698
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,raw_attention,,deletion,development_mean_rgb,59,0.3010204081632653,0.2626326382160187
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,raw_attention,,deletion,development_mean_rgb,78,0.3979591836734694,0.04323823004961014
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,raw_attention,,deletion,development_mean_rgb,98,0.5,0.03436247631907463
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,raw_attention,,deletion,development_mean_rgb,118,0.6020408163265306,0.01331871747970581
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,raw_attention,,deletion,development_mean_rgb,137,0.6989795918367347,0.0031095780432224274
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,raw_attention,,deletion,development_mean_rgb,157,0.8010204081632653,0.0032523972913622856
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,raw_attention,,deletion,development_mean_rgb,176,0.8979591836734694,0.004750920459628105
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,raw_attention,,deletion,development_mean_rgb,196,1.0,0.0012179611949250102
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,attention_rollout,,deletion,development_mean_rgb,0,0.0,0.24521508812904358
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,attention_rollout,,deletion,development_mean_rgb,20,0.10204081632653061,0.3175467848777771
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,attention_rollout,,deletion,development_mean_rgb,39,0.1989795918367347,0.29487359523773193
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,attention_rollout,,deletion,development_mean_rgb,59,0.3010204081632653,0.1894567459821701
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,attention_rollout,,deletion,development_mean_rgb,78,0.3979591836734694,0.16881322860717773
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,attention_rollout,,deletion,development_mean_rgb,98,0.5,0.1129458025097847
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,attention_rollout,,deletion,development_mean_rgb,118,0.6020408163265306,0.2291683405637741
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,attention_rollout,,deletion,development_mean_rgb,137,0.6989795918367347,0.062307629734277725
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,attention_rollout,,deletion,development_mean_rgb,157,0.8010204081632653,0.011696169152855873
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,attention_rollout,,deletion,development_mean_rgb,176,0.8979591836734694,0.006818450056016445
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,attention_rollout,,deletion,development_mean_rgb,196,1.0,0.0012179611949250102
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,375,deletion,development_mean_rgb,0,0.0,0.24521508812904358
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.3574608266353607
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.30508923530578613
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.08185933530330658
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.02060835435986519
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,375,deletion,development_mean_rgb,98,0.5,0.04270156845450401
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,375,deletion,development_mean_rgb,118,0.6020408163265306,0.09670529514551163
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,375,deletion,development_mean_rgb,137,0.6989795918367347,0.1162266880273819
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,375,deletion,development_mean_rgb,157,0.8010204081632653,0.0661829486489296
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.08403182029724121
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,375,deletion,development_mean_rgb,196,1.0,0.0012179611949250102
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,376,deletion,development_mean_rgb,0,0.0,0.24521508812904358
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.2316988855600357
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.1307239532470703
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.05029171705245972
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.051239486783742905
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,376,deletion,development_mean_rgb,98,0.5,0.025315970182418823
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.06516381353139877
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,376,deletion,development_mean_rgb,137,0.6989795918367347,0.14190605282783508
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,376,deletion,development_mean_rgb,157,0.8010204081632653,0.09207040071487427
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,376,deletion,development_mean_rgb,176,0.8979591836734694,0.008041946217417717
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,376,deletion,development_mean_rgb,196,1.0,0.0012179611949250102
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,377,deletion,development_mean_rgb,0,0.0,0.24521508812904358
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.2236415445804596
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.26848581433296204
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.23504573106765747
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.1413062959909439
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,377,deletion,development_mean_rgb,98,0.5,0.044623833149671555
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,377,deletion,development_mean_rgb,118,0.6020408163265306,0.05989483371376991
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,377,deletion,development_mean_rgb,137,0.6989795918367347,0.09998276084661484
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.08504967391490936
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.028519930317997932
+deit_small,mps,15fa05b10e3a392cb175,848,tape player,random,377,deletion,development_mean_rgb,196,1.0,0.0012179611949250102
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,raw_attention,,deletion,development_mean_rgb,0,0.0,0.746766209602356
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,raw_attention,,deletion,development_mean_rgb,20,0.10204081632653061,0.7089512944221497
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,raw_attention,,deletion,development_mean_rgb,39,0.1989795918367347,0.506924033164978
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,raw_attention,,deletion,development_mean_rgb,59,0.3010204081632653,0.2236998826265335
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,raw_attention,,deletion,development_mean_rgb,78,0.3979591836734694,0.16804303228855133
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,raw_attention,,deletion,development_mean_rgb,98,0.5,0.06298284232616425
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,raw_attention,,deletion,development_mean_rgb,118,0.6020408163265306,0.13215571641921997
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,raw_attention,,deletion,development_mean_rgb,137,0.6989795918367347,0.2318968027830124
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,raw_attention,,deletion,development_mean_rgb,157,0.8010204081632653,0.04833083599805832
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,raw_attention,,deletion,development_mean_rgb,176,0.8979591836734694,0.00488473242148757
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,raw_attention,,deletion,development_mean_rgb,196,1.0,0.0007525113178417087
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,attention_rollout,,deletion,development_mean_rgb,0,0.0,0.746766209602356
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,attention_rollout,,deletion,development_mean_rgb,20,0.10204081632653061,0.7041244506835938
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,attention_rollout,,deletion,development_mean_rgb,39,0.1989795918367347,0.6212783455848694
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,attention_rollout,,deletion,development_mean_rgb,59,0.3010204081632653,0.6548852324485779
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,attention_rollout,,deletion,development_mean_rgb,78,0.3979591836734694,0.47938966751098633
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,attention_rollout,,deletion,development_mean_rgb,98,0.5,0.40212881565093994
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,attention_rollout,,deletion,development_mean_rgb,118,0.6020408163265306,0.21225698292255402
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,attention_rollout,,deletion,development_mean_rgb,137,0.6989795918367347,0.05928383767604828
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,attention_rollout,,deletion,development_mean_rgb,157,0.8010204081632653,0.024062952026724815
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,attention_rollout,,deletion,development_mean_rgb,176,0.8979591836734694,0.004075187724083662
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,attention_rollout,,deletion,development_mean_rgb,196,1.0,0.0007525113178417087
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,0,0.0,0.746766209602356
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.6769049763679504
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.6440104842185974
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.6171451210975647
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.5840045213699341
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,98,0.5,0.38355904817581177
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,118,0.6020408163265306,0.46647340059280396
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,137,0.6989795918367347,0.5543875694274902
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,157,0.8010204081632653,0.11269637197256088
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.043180663138628006
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,375,deletion,development_mean_rgb,196,1.0,0.0007525113178417087
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,0,0.0,0.746766209602356
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.6513214111328125
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.5934978723526001
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.5489546656608582
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.4821270704269409
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,98,0.5,0.5364489555358887
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.4885551929473877
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,137,0.6989795918367347,0.26135388016700745
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,157,0.8010204081632653,0.007667127531021833
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,176,0.8979591836734694,0.005023118108510971
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,376,deletion,development_mean_rgb,196,1.0,0.0007525113178417087
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,0,0.0,0.746766209602356
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.7304337620735168
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.7079604864120483
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.5715662240982056
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.5250480771064758
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,98,0.5,0.5452322363853455
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,118,0.6020408163265306,0.09431184828281403
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,137,0.6989795918367347,0.10057017207145691
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.09093892574310303
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.05672011151909828
+deit_small,mps,598f2d28c9a16dd6dc08,491,chain saw,random,377,deletion,development_mean_rgb,196,1.0,0.0007525113178417087
+deit_small,mps,1ccb84f972109d50d7a7,497,church,raw_attention,,deletion,development_mean_rgb,0,0.0,0.6271026730537415
+deit_small,mps,1ccb84f972109d50d7a7,497,church,raw_attention,,deletion,development_mean_rgb,20,0.10204081632653061,0.5236533880233765
+deit_small,mps,1ccb84f972109d50d7a7,497,church,raw_attention,,deletion,development_mean_rgb,39,0.1989795918367347,0.4709213674068451
+deit_small,mps,1ccb84f972109d50d7a7,497,church,raw_attention,,deletion,development_mean_rgb,59,0.3010204081632653,0.26186051964759827
+deit_small,mps,1ccb84f972109d50d7a7,497,church,raw_attention,,deletion,development_mean_rgb,78,0.3979591836734694,0.33069196343421936
+deit_small,mps,1ccb84f972109d50d7a7,497,church,raw_attention,,deletion,development_mean_rgb,98,0.5,0.12209179252386093
+deit_small,mps,1ccb84f972109d50d7a7,497,church,raw_attention,,deletion,development_mean_rgb,118,0.6020408163265306,0.0878896713256836
+deit_small,mps,1ccb84f972109d50d7a7,497,church,raw_attention,,deletion,development_mean_rgb,137,0.6989795918367347,0.0058653391897678375
+deit_small,mps,1ccb84f972109d50d7a7,497,church,raw_attention,,deletion,development_mean_rgb,157,0.8010204081632653,0.013780759647488594
+deit_small,mps,1ccb84f972109d50d7a7,497,church,raw_attention,,deletion,development_mean_rgb,176,0.8979591836734694,0.0034990038257092237
+deit_small,mps,1ccb84f972109d50d7a7,497,church,raw_attention,,deletion,development_mean_rgb,196,1.0,0.0007200998952612281
+deit_small,mps,1ccb84f972109d50d7a7,497,church,attention_rollout,,deletion,development_mean_rgb,0,0.0,0.6271026730537415
+deit_small,mps,1ccb84f972109d50d7a7,497,church,attention_rollout,,deletion,development_mean_rgb,20,0.10204081632653061,0.3843197822570801
+deit_small,mps,1ccb84f972109d50d7a7,497,church,attention_rollout,,deletion,development_mean_rgb,39,0.1989795918367347,0.21970874071121216
+deit_small,mps,1ccb84f972109d50d7a7,497,church,attention_rollout,,deletion,development_mean_rgb,59,0.3010204081632653,0.1474793702363968
+deit_small,mps,1ccb84f972109d50d7a7,497,church,attention_rollout,,deletion,development_mean_rgb,78,0.3979591836734694,0.08370117098093033
+deit_small,mps,1ccb84f972109d50d7a7,497,church,attention_rollout,,deletion,development_mean_rgb,98,0.5,0.11216951161623001
+deit_small,mps,1ccb84f972109d50d7a7,497,church,attention_rollout,,deletion,development_mean_rgb,118,0.6020408163265306,0.09226871281862259
+deit_small,mps,1ccb84f972109d50d7a7,497,church,attention_rollout,,deletion,development_mean_rgb,137,0.6989795918367347,0.10662584006786346
+deit_small,mps,1ccb84f972109d50d7a7,497,church,attention_rollout,,deletion,development_mean_rgb,157,0.8010204081632653,0.11526571959257126
+deit_small,mps,1ccb84f972109d50d7a7,497,church,attention_rollout,,deletion,development_mean_rgb,176,0.8979591836734694,0.1150432750582695
+deit_small,mps,1ccb84f972109d50d7a7,497,church,attention_rollout,,deletion,development_mean_rgb,196,1.0,0.0007200998952612281
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,0,0.0,0.6271026730537415
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.6057199239730835
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.3427872061729431
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.18123412132263184
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.09995487332344055
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,98,0.5,0.05861508101224899
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,118,0.6020408163265306,0.021645987406373024
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,137,0.6989795918367347,0.005646531004458666
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,157,0.8010204081632653,0.00429616728797555
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.009124076925218105
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,375,deletion,development_mean_rgb,196,1.0,0.0007200998952612281
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,0,0.0,0.6271026730537415
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.42821455001831055
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.3213316798210144
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.1906355321407318
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.1280246526002884
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,98,0.5,0.06862422823905945
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.03730276972055435
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,137,0.6989795918367347,0.07336068153381348
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,157,0.8010204081632653,0.15695685148239136
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,176,0.8979591836734694,0.004453826695680618
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,376,deletion,development_mean_rgb,196,1.0,0.0007200998952612281
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,0,0.0,0.6271026730537415
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.6065877676010132
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.5418829917907715
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.4559350609779358
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.3269615173339844
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,98,0.5,0.21761614084243774
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,118,0.6020408163265306,0.3595566153526306
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,137,0.6989795918367347,0.13134801387786865
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.053086619824171066
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.24115750193595886
+deit_small,mps,1ccb84f972109d50d7a7,497,church,random,377,deletion,development_mean_rgb,196,1.0,0.0007200998952612281
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,raw_attention,,deletion,development_mean_rgb,0,0.0,0.8527970314025879
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,raw_attention,,deletion,development_mean_rgb,20,0.10204081632653061,0.8445424437522888
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,raw_attention,,deletion,development_mean_rgb,39,0.1989795918367347,0.7873872518539429
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,raw_attention,,deletion,development_mean_rgb,59,0.3010204081632653,0.7168102860450745
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,raw_attention,,deletion,development_mean_rgb,78,0.3979591836734694,0.4762846529483795
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,raw_attention,,deletion,development_mean_rgb,98,0.5,0.023659612983465195
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,raw_attention,,deletion,development_mean_rgb,118,0.6020408163265306,0.005876557435840368
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,raw_attention,,deletion,development_mean_rgb,137,0.6989795918367347,0.0035528638400137424
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,raw_attention,,deletion,development_mean_rgb,157,0.8010204081632653,0.0017415599431842566
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,raw_attention,,deletion,development_mean_rgb,176,0.8979591836734694,0.001741197775118053
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,raw_attention,,deletion,development_mean_rgb,196,1.0,0.0008352104923687875
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,attention_rollout,,deletion,development_mean_rgb,0,0.0,0.8527970314025879
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,attention_rollout,,deletion,development_mean_rgb,20,0.10204081632653061,0.8569673299789429
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,attention_rollout,,deletion,development_mean_rgb,39,0.1989795918367347,0.7979294061660767
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,attention_rollout,,deletion,development_mean_rgb,59,0.3010204081632653,0.7269300222396851
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,attention_rollout,,deletion,development_mean_rgb,78,0.3979591836734694,0.798915445804596
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,attention_rollout,,deletion,development_mean_rgb,98,0.5,0.8147934079170227
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,attention_rollout,,deletion,development_mean_rgb,118,0.6020408163265306,0.8211066722869873
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,attention_rollout,,deletion,development_mean_rgb,137,0.6989795918367347,0.8093197345733643
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,attention_rollout,,deletion,development_mean_rgb,157,0.8010204081632653,0.7245914936065674
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,attention_rollout,,deletion,development_mean_rgb,176,0.8979591836734694,0.25562021136283875
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,attention_rollout,,deletion,development_mean_rgb,196,1.0,0.0008352104923687875
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,0,0.0,0.8527970314025879
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.5868518948554993
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.46522971987724304
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.720613420009613
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.7818515300750732
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,98,0.5,0.7802110314369202
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,118,0.6020408163265306,0.7326996922492981
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,137,0.6989795918367347,0.20299094915390015
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,157,0.8010204081632653,0.2877538800239563
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.0642293393611908
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,375,deletion,development_mean_rgb,196,1.0,0.0008352104923687875
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,0,0.0,0.8527970314025879
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.852691113948822
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.8370239734649658
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.7838672399520874
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.5847585797309875
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,98,0.5,0.42140087485313416
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.11900243163108826
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,137,0.6989795918367347,0.08810263872146606
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,157,0.8010204081632653,0.009773513302206993
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,176,0.8979591836734694,0.004482315853238106
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,376,deletion,development_mean_rgb,196,1.0,0.0008352104923687875
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,0,0.0,0.8527970314025879
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.8078213930130005
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.5227305889129639
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.6828629970550537
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.6506394147872925
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,98,0.5,0.7518455386161804
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,118,0.6020408163265306,0.5076460838317871
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,137,0.6989795918367347,0.08764147013425827
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.0027388324961066246
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.0031367503106594086
+deit_small,mps,cc15f9e339a4f9e646ce,566,French horn,random,377,deletion,development_mean_rgb,196,1.0,0.0008352104923687875
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,raw_attention,,deletion,development_mean_rgb,0,0.0,0.8972206711769104
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,raw_attention,,deletion,development_mean_rgb,20,0.10204081632653061,0.9238259196281433
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,raw_attention,,deletion,development_mean_rgb,39,0.1989795918367347,0.8990154266357422
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,raw_attention,,deletion,development_mean_rgb,59,0.3010204081632653,0.8505401015281677
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,raw_attention,,deletion,development_mean_rgb,78,0.3979591836734694,0.7642136812210083
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,raw_attention,,deletion,development_mean_rgb,98,0.5,0.3964076340198517
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,raw_attention,,deletion,development_mean_rgb,118,0.6020408163265306,0.44140002131462097
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,raw_attention,,deletion,development_mean_rgb,137,0.6989795918367347,0.1266074776649475
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,raw_attention,,deletion,development_mean_rgb,157,0.8010204081632653,0.06256602704524994
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,raw_attention,,deletion,development_mean_rgb,176,0.8979591836734694,0.004364295396953821
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,raw_attention,,deletion,development_mean_rgb,196,1.0,0.0011026440188288689
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,attention_rollout,,deletion,development_mean_rgb,0,0.0,0.8972206711769104
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,attention_rollout,,deletion,development_mean_rgb,20,0.10204081632653061,0.9234474897384644
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,attention_rollout,,deletion,development_mean_rgb,39,0.1989795918367347,0.9116734266281128
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,attention_rollout,,deletion,development_mean_rgb,59,0.3010204081632653,0.8748170137405396
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,attention_rollout,,deletion,development_mean_rgb,78,0.3979591836734694,0.7085665464401245
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,attention_rollout,,deletion,development_mean_rgb,98,0.5,0.4019191563129425
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,attention_rollout,,deletion,development_mean_rgb,118,0.6020408163265306,0.07874652743339539
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,attention_rollout,,deletion,development_mean_rgb,137,0.6989795918367347,0.04164646565914154
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,attention_rollout,,deletion,development_mean_rgb,157,0.8010204081632653,0.01901879906654358
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,attention_rollout,,deletion,development_mean_rgb,176,0.8979591836734694,0.0022523936349898577
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,attention_rollout,,deletion,development_mean_rgb,196,1.0,0.0011026440188288689
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,0,0.0,0.8972206711769104
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.920692503452301
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.9168832302093506
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.9253202080726624
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.9100103378295898
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,98,0.5,0.8905582427978516
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,118,0.6020408163265306,0.838063657283783
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,137,0.6989795918367347,0.8942416310310364
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,157,0.8010204081632653,0.8091238737106323
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.8177548050880432
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,375,deletion,development_mean_rgb,196,1.0,0.0011026440188288689
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,0,0.0,0.8972206711769104
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.9087637066841125
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.9180278778076172
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.9278696775436401
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.915280282497406
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,98,0.5,0.9090039134025574
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.8709887266159058
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,137,0.6989795918367347,0.6612693667411804
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,157,0.8010204081632653,0.47081759572029114
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,176,0.8979591836734694,0.0528850182890892
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,376,deletion,development_mean_rgb,196,1.0,0.0011026440188288689
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,0,0.0,0.8972206711769104
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.9092302918434143
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.9103983640670776
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.9229413270950317
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.9208832383155823
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,98,0.5,0.864777147769928
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,118,0.6020408163265306,0.7808487415313721
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,137,0.6989795918367347,0.8349215388298035
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.5370048880577087
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.09848619252443314
+deit_small,mps,da0dcdc89c5182ac40c3,569,garbage truck,random,377,deletion,development_mean_rgb,196,1.0,0.0011026440188288689
+deit_small,mps,bead155b78016141b5c9,571,gas pump,raw_attention,,deletion,development_mean_rgb,0,0.0,0.8684096336364746
+deit_small,mps,bead155b78016141b5c9,571,gas pump,raw_attention,,deletion,development_mean_rgb,20,0.10204081632653061,0.8447371125221252
+deit_small,mps,bead155b78016141b5c9,571,gas pump,raw_attention,,deletion,development_mean_rgb,39,0.1989795918367347,0.8013952374458313
+deit_small,mps,bead155b78016141b5c9,571,gas pump,raw_attention,,deletion,development_mean_rgb,59,0.3010204081632653,0.6710028052330017
+deit_small,mps,bead155b78016141b5c9,571,gas pump,raw_attention,,deletion,development_mean_rgb,78,0.3979591836734694,0.5875284671783447
+deit_small,mps,bead155b78016141b5c9,571,gas pump,raw_attention,,deletion,development_mean_rgb,98,0.5,0.14189283549785614
+deit_small,mps,bead155b78016141b5c9,571,gas pump,raw_attention,,deletion,development_mean_rgb,118,0.6020408163265306,0.06848954409360886
+deit_small,mps,bead155b78016141b5c9,571,gas pump,raw_attention,,deletion,development_mean_rgb,137,0.6989795918367347,0.023892922326922417
+deit_small,mps,bead155b78016141b5c9,571,gas pump,raw_attention,,deletion,development_mean_rgb,157,0.8010204081632653,0.023327838629484177
+deit_small,mps,bead155b78016141b5c9,571,gas pump,raw_attention,,deletion,development_mean_rgb,176,0.8979591836734694,0.017484063282608986
+deit_small,mps,bead155b78016141b5c9,571,gas pump,raw_attention,,deletion,development_mean_rgb,196,1.0,0.000934627081733197
+deit_small,mps,bead155b78016141b5c9,571,gas pump,attention_rollout,,deletion,development_mean_rgb,0,0.0,0.8684096336364746
+deit_small,mps,bead155b78016141b5c9,571,gas pump,attention_rollout,,deletion,development_mean_rgb,20,0.10204081632653061,0.85292649269104
+deit_small,mps,bead155b78016141b5c9,571,gas pump,attention_rollout,,deletion,development_mean_rgb,39,0.1989795918367347,0.8405578136444092
+deit_small,mps,bead155b78016141b5c9,571,gas pump,attention_rollout,,deletion,development_mean_rgb,59,0.3010204081632653,0.7976981401443481
+deit_small,mps,bead155b78016141b5c9,571,gas pump,attention_rollout,,deletion,development_mean_rgb,78,0.3979591836734694,0.8495118021965027
+deit_small,mps,bead155b78016141b5c9,571,gas pump,attention_rollout,,deletion,development_mean_rgb,98,0.5,0.6402768492698669
+deit_small,mps,bead155b78016141b5c9,571,gas pump,attention_rollout,,deletion,development_mean_rgb,118,0.6020408163265306,0.5826748609542847
+deit_small,mps,bead155b78016141b5c9,571,gas pump,attention_rollout,,deletion,development_mean_rgb,137,0.6989795918367347,0.11231880635023117
+deit_small,mps,bead155b78016141b5c9,571,gas pump,attention_rollout,,deletion,development_mean_rgb,157,0.8010204081632653,0.05029096454381943
+deit_small,mps,bead155b78016141b5c9,571,gas pump,attention_rollout,,deletion,development_mean_rgb,176,0.8979591836734694,0.047974083572626114
+deit_small,mps,bead155b78016141b5c9,571,gas pump,attention_rollout,,deletion,development_mean_rgb,196,1.0,0.000934627081733197
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,0,0.0,0.8684096336364746
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.869159460067749
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.8282020092010498
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.8104924559593201
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.8112092614173889
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,98,0.5,0.7852054238319397
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,118,0.6020408163265306,0.6960525512695312
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,137,0.6989795918367347,0.5761190056800842
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,157,0.8010204081632653,0.22147531807422638
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.032398004084825516
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,375,deletion,development_mean_rgb,196,1.0,0.000934627081733197
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,0,0.0,0.8684096336364746
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.8215811252593994
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.844964325428009
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.8405339121818542
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.8313127160072327
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,98,0.5,0.8426001667976379
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.8430707454681396
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,137,0.6989795918367347,0.7909401059150696
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,157,0.8010204081632653,0.5395187735557556
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,176,0.8979591836734694,0.12491876631975174
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,376,deletion,development_mean_rgb,196,1.0,0.000934627081733197
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,0,0.0,0.8684096336364746
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.827555239200592
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.8351587653160095
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.8496811389923096
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.862421989440918
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,98,0.5,0.8466317057609558
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,118,0.6020408163265306,0.8357831239700317
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,137,0.6989795918367347,0.7659915089607239
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.2764064073562622
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.017962493002414703
+deit_small,mps,bead155b78016141b5c9,571,gas pump,random,377,deletion,development_mean_rgb,196,1.0,0.000934627081733197
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,raw_attention,,deletion,development_mean_rgb,0,0.0,0.8962015509605408
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,raw_attention,,deletion,development_mean_rgb,20,0.10204081632653061,0.86098712682724
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,raw_attention,,deletion,development_mean_rgb,39,0.1989795918367347,0.8281161785125732
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,raw_attention,,deletion,development_mean_rgb,59,0.3010204081632653,0.4891122579574585
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,raw_attention,,deletion,development_mean_rgb,78,0.3979591836734694,0.07493210583925247
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,raw_attention,,deletion,development_mean_rgb,98,0.5,0.012822833843529224
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,raw_attention,,deletion,development_mean_rgb,118,0.6020408163265306,0.012568369507789612
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,raw_attention,,deletion,development_mean_rgb,137,0.6989795918367347,0.013393137603998184
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,raw_attention,,deletion,development_mean_rgb,157,0.8010204081632653,0.02023589424788952
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,raw_attention,,deletion,development_mean_rgb,176,0.8979591836734694,0.0018638836918398738
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,raw_attention,,deletion,development_mean_rgb,196,1.0,0.0010703366715461016
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,attention_rollout,,deletion,development_mean_rgb,0,0.0,0.8962015509605408
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,attention_rollout,,deletion,development_mean_rgb,20,0.10204081632653061,0.8683952689170837
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,attention_rollout,,deletion,development_mean_rgb,39,0.1989795918367347,0.8457878232002258
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,attention_rollout,,deletion,development_mean_rgb,59,0.3010204081632653,0.8334622383117676
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,attention_rollout,,deletion,development_mean_rgb,78,0.3979591836734694,0.8762089610099792
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,attention_rollout,,deletion,development_mean_rgb,98,0.5,0.6546502113342285
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,attention_rollout,,deletion,development_mean_rgb,118,0.6020408163265306,0.14786744117736816
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,attention_rollout,,deletion,development_mean_rgb,137,0.6989795918367347,0.04612404853105545
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,attention_rollout,,deletion,development_mean_rgb,157,0.8010204081632653,0.018831880763173103
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,attention_rollout,,deletion,development_mean_rgb,176,0.8979591836734694,0.003318741684779525
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,attention_rollout,,deletion,development_mean_rgb,196,1.0,0.0010703366715461016
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,0,0.0,0.8962015509605408
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.8531638979911804
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.8642377853393555
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.8722976446151733
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.8608828783035278
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,98,0.5,0.8692828416824341
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,118,0.6020408163265306,0.8622609972953796
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,137,0.6989795918367347,0.8509893417358398
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,157,0.8010204081632653,0.793833315372467
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.37087345123291016
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,375,deletion,development_mean_rgb,196,1.0,0.0010703366715461016
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,0,0.0,0.8962015509605408
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.8119567036628723
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.8111869692802429
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.7978644371032715
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.785742461681366
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,98,0.5,0.8419338464736938
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.8256649971008301
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,137,0.6989795918367347,0.7778639793395996
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,157,0.8010204081632653,0.6868022084236145
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,176,0.8979591836734694,0.18166127800941467
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,376,deletion,development_mean_rgb,196,1.0,0.0010703366715461016
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,0,0.0,0.8962015509605408
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.8585487604141235
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.8421210050582886
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.7797186970710754
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.777590811252594
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,98,0.5,0.7917051315307617
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,118,0.6020408163265306,0.7907125949859619
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,137,0.6989795918367347,0.6763179898262024
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.3635983467102051
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.24505411088466644
+deit_small,mps,412ff93c6b18ed65d9d0,574,golf ball,random,377,deletion,development_mean_rgb,196,1.0,0.0010703366715461016
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,raw_attention,,deletion,development_mean_rgb,0,0.0,0.8039308190345764
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,raw_attention,,deletion,development_mean_rgb,20,0.10204081632653061,0.46103909611701965
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,raw_attention,,deletion,development_mean_rgb,39,0.1989795918367347,0.16348233819007874
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,raw_attention,,deletion,development_mean_rgb,59,0.3010204081632653,0.023831689730286598
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,raw_attention,,deletion,development_mean_rgb,78,0.3979591836734694,0.019511934369802475
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,raw_attention,,deletion,development_mean_rgb,98,0.5,0.014646694995462894
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,raw_attention,,deletion,development_mean_rgb,118,0.6020408163265306,0.009429750964045525
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,raw_attention,,deletion,development_mean_rgb,137,0.6989795918367347,0.011071134358644485
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,raw_attention,,deletion,development_mean_rgb,157,0.8010204081632653,0.008274386636912823
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,raw_attention,,deletion,development_mean_rgb,176,0.8979591836734694,0.009093686006963253
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,raw_attention,,deletion,development_mean_rgb,196,1.0,0.001356271794065833
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,attention_rollout,,deletion,development_mean_rgb,0,0.0,0.8039308190345764
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,attention_rollout,,deletion,development_mean_rgb,20,0.10204081632653061,0.19058983027935028
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,attention_rollout,,deletion,development_mean_rgb,39,0.1989795918367347,0.08303074538707733
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,attention_rollout,,deletion,development_mean_rgb,59,0.3010204081632653,0.019102908670902252
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,attention_rollout,,deletion,development_mean_rgb,78,0.3979591836734694,0.013700876384973526
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,attention_rollout,,deletion,development_mean_rgb,98,0.5,0.008313009515404701
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,attention_rollout,,deletion,development_mean_rgb,118,0.6020408163265306,0.006165358237922192
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,attention_rollout,,deletion,development_mean_rgb,137,0.6989795918367347,0.0059242285788059235
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,attention_rollout,,deletion,development_mean_rgb,157,0.8010204081632653,0.0046173338778316975
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,attention_rollout,,deletion,development_mean_rgb,176,0.8979591836734694,0.00593791576102376
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,attention_rollout,,deletion,development_mean_rgb,196,1.0,0.001356271794065833
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,0,0.0,0.8039308190345764
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,20,0.10204081632653061,0.7431621551513672
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,39,0.1989795918367347,0.6291712522506714
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,59,0.3010204081632653,0.5808858275413513
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,78,0.3979591836734694,0.6283155679702759
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,98,0.5,0.4824749827384949
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,118,0.6020408163265306,0.1847577691078186
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,137,0.6989795918367347,0.12914645671844482
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,157,0.8010204081632653,0.05255156010389328
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,176,0.8979591836734694,0.029399311169981956
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,375,deletion,development_mean_rgb,196,1.0,0.001356271794065833
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,0,0.0,0.8039308190345764
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,20,0.10204081632653061,0.7478622198104858
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,39,0.1989795918367347,0.7592669129371643
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,59,0.3010204081632653,0.5455847382545471
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,78,0.3979591836734694,0.45901423692703247
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,98,0.5,0.3694644570350647
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,118,0.6020408163265306,0.18986950814723969
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,137,0.6989795918367347,0.15868186950683594
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,157,0.8010204081632653,0.12571750581264496
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,176,0.8979591836734694,0.015352186746895313
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,376,deletion,development_mean_rgb,196,1.0,0.001356271794065833
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,0,0.0,0.8039308190345764
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,20,0.10204081632653061,0.7234201431274414
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,39,0.1989795918367347,0.6424545645713806
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,59,0.3010204081632653,0.22559399902820587
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,78,0.3979591836734694,0.30017587542533875
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,98,0.5,0.2664071023464203
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,118,0.6020408163265306,0.1734950989484787
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,137,0.6989795918367347,0.08916521817445755
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,157,0.8010204081632653,0.0070975362323224545
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,176,0.8979591836734694,0.00949137844145298
+deit_small,mps,c3bf64bb2408416a0a7d,701,parachute,random,377,deletion,development_mean_rgb,196,1.0,0.001356271794065833

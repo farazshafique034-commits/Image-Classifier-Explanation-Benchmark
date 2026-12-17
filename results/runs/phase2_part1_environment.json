@@ -1,0 +1,46 @@
+{
+  "phase": "2.1",
+  "checked_at_utc": "2026-12-17T06:22:59.296677+00:00",
+  "python_version": "3.12.10",
+  "python_executable": "/Users/ayaz/Documents/AI375-Project19/.venv/bin/python",
+  "virtual_environment_active": true,
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "architecture": "arm64",
+  "mps_operator_fallback_env": null,
+  "packages": {
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "timm": "1.0.32",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "Pillow": "13.0.0",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "streamlit": "1.68.0",
+    "plotly": "7.2.0",
+    "pytest": "9.2.0"
+  },
+  "device": {
+    "requested": "auto",
+    "available": {
+      "cuda": false,
+      "mps": true,
+      "cpu": true
+    },
+    "preferred": "mps",
+    "verified": "mps",
+    "fallback_reason": null,
+    "failed_checks": {},
+    "forward_score": 9.0,
+    "input_gradient": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.0
+      ]
+    ]
+  }
+}

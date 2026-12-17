@@ -1,0 +1,17 @@
+{
+  "checkpoint": "IMAGENET1K_V1",
+  "config_sha256": "3b55846711be7d72edf0a18b646b86edbbab24bf5330b664371e9553a6d0be5d",
+  "device": "mps",
+  "fallback_reason": null,
+  "flat_maps": 0,
+  "gallery": "results/runs/phase4_cnn/20261217T064044163831Z/cnn_pilot_gallery.png",
+  "layer": "layer4[-1]",
+  "map_index": "results/runs/phase4_cnn/20261217T064044163831Z/map_index.csv",
+  "maps_saved": 20,
+  "model": "resnet50",
+  "pilot_images": 10,
+  "pilot_manifest_sha256": "17feb445a8dac83d17dfd12d9b4a2432184ca126e2c23cf8ba5b079f576b9362",
+  "run_id": "20261217T064044163831Z",
+  "source_baseline": "results/runs/phase3_baseline/5a0558b68579ada4/summary.json",
+  "target_policy": "original_top1_from_saved_baseline"
+}

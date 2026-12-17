@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "created_at_utc": "2026-12-17T11:59:56.402771+00:00",
+  "case_id": "19fc9c4dedfa5d2f6e614b2726d5ea035c5ace79f3dbc2f34645fe9b99a7aa5b",
+  "explanation_method": "grad_cam",
+  "explanation_model": "resnet50",
+  "scoring_grid_side": 14,
+  "handoff": {
+    "id": "10d3b5ccfee0462d9d656d1c55b3ced2",
+    "case_id": "19fc9c4dedfa5d2f6e614b2726d5ea035c5ace79f3dbc2f34645fe9b99a7aa5b",
+    "a": [
+      5,
+      3
+    ],
+    "b": [
+      8,
+      10
+    ]
+  },
+  "development_rgb_mean_0_to_1": [
+    0.46618228385104044,
+    0.45530156593887555,
+    0.4241742087459984
+  ],
+  "blur_radius_px": 5,
+  "csv": "region_comparison.csv",
+  "figure": "region_comparison.png",
+  "rows": [
+    {
+      "image_sha256": "395675d59054a464c6e8ac942ee094181650d077780e367d3bdaa921fe45354a",
+      "model": "ResNet-50",
+      "checkpoint": "IMAGENET1K_V1",
+      "device": "mps",
+      "case_target": "coffee mug",
+      "target_index": 504,
+      "fill": "development_mean_rgb",
+      "radius_in_patches": 2,
+      "patch_size_px": 16,
+      "patches_per_region": 13,
+      "patches_in_overlap": 0,
+      "a_row": 5,
+      "a_column": 3,
+      "b_row": 8,
+      "b_column": 10,
+      "a_patch_indices_row_major": "[30, 43, 44, 45, 56, 57, 58, 59, 60, 71, 72, 73, 86]",
+      "b_patch_indices_row_major": "[79, 92, 93, 94, 105, 106, 107, 108, 109, 120, 121, 122, 135]",
+      "original_probability": 0.042927201837301254,
+      "a_probability": 0.13660681247711182,
+      "b_probability": 0.01771407760679722,
+      "a_change_pp": 9.367961063981056,
+      "b_change_pp": -2.5213124230504036,
+      "fallback_reason": "",
+      "configuration_sha256": "3b55846711be7d72edf0a18b646b86edbbab24bf5330b664371e9553a6d0be5d",
+      "explanation_model": "resnet50",
+      "explanation_method": "grad_cam",
+      "explanation_checkpoint": "IMAGENET1K_V1",
+      "explanation_device": "mps",
+      "handoff_id": "10d3b5ccfee0462d9d656d1c55b3ced2"
+    },
+    {
+      "image_sha256": "395675d59054a464c6e8ac942ee094181650d077780e367d3bdaa921fe45354a",
+      "model": "DeiT-Small",
+      "checkpoint": "deit_small_patch16_224.fb_in1k",
+      "device": "mps",
+      "case_target": "coffee mug",
+      "target_index": 504,
+      "fill": "development_mean_rgb",
+      "radius_in_patches": 2,
+      "patch_size_px": 16,
+      "patches_per_region": 13,
+      "patches_in_overlap": 0,
+      "a_row": 5,
+      "a_column": 3,
+      "b_row": 8,
+      "b_column": 10,
+      "a_patch_indices_row_major": "[30, 43, 44, 45, 56, 57, 58, 59, 60, 71, 72, 73, 86]",
+      "b_patch_indices_row_major": "[79, 92, 93, 94, 105, 106, 107, 108, 109, 120, 121, 122, 135]",
+      "original_probability": 0.06574666500091553,
+      "a_probability": 0.07267224788665771,
+      "b_probability": 0.06494144350290298,
+      "a_change_pp": 0.6925582885742188,
+      "b_change_pp": -0.08052214980125427,
+      "fallback_reason": "",
+      "configuration_sha256": "3b55846711be7d72edf0a18b646b86edbbab24bf5330b664371e9553a6d0be5d",
+      "explanation_model": "resnet50",
+      "explanation_method": "grad_cam",
+      "explanation_checkpoint": "IMAGENET1K_V1",
+      "explanation_device": "mps",
+      "handoff_id": "10d3b5ccfee0462d9d656d1c55b3ced2"
+    }
+  ]
+}

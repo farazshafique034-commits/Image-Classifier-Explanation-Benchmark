@@ -1,0 +1,26 @@
+{
+  "created_at_utc": "2026-12-17T09:51:50.494956+00:00",
+  "image_id": "412ff93c6b18ed65d9d0",
+  "image_sha256": "1cb21450e5b8ca9bf9a60a6826f662ac448595a343ec1eef1c41c4213bb6c0f4",
+  "model": "deit_small",
+  "checkpoint": "deit_small_patch16_224.fb_in1k",
+  "device": "mps",
+  "fallback_reason": null,
+  "top_prediction_index": 574,
+  "blocks": 12,
+  "heads": 6,
+  "patch_grid": [
+    14,
+    14
+  ],
+  "maximum_logit_difference": 1.817941665649414e-06,
+  "maximum_attention_row_sum_error": 2.945039341284428e-07,
+  "configuration_sha256": "3b55846711be7d72edf0a18b646b86edbbab24bf5330b664371e9553a6d0be5d",
+  "versions": {
+    "timm": "1.0.32",
+    "torch": "2.15.0",
+    "plotly": "7.2.0"
+  },
+  "array_file": "attention_flow.npz",
+  "viewer_file": "attention_flow.html"
+}

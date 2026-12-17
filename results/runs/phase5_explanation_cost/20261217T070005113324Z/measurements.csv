@@ -1,0 +1,101 @@
+model,device,image_id,stage,method,mode,milliseconds
+resnet50,mps,e67c53a434516e1674b3,map_generation,grad_cam + grad_cam_plus_plus,both_maps,19.374959
+resnet50,mps,e67c53a434516e1674b3,full_curve,grad_cam,deletion,88.868917
+resnet50,mps,e67c53a434516e1674b3,full_curve,grad_cam,insertion,87.897083
+resnet50,mps,e67c53a434516e1674b3,full_curve,grad_cam_plus_plus,deletion,90.784667
+resnet50,mps,e67c53a434516e1674b3,full_curve,grad_cam_plus_plus,insertion,93.204833
+resnet50,mps,21b22e5c6d2886fc23da,map_generation,grad_cam + grad_cam_plus_plus,both_maps,15.159958
+resnet50,mps,21b22e5c6d2886fc23da,full_curve,grad_cam,deletion,90.241833
+resnet50,mps,21b22e5c6d2886fc23da,full_curve,grad_cam,insertion,89.698333
+resnet50,mps,21b22e5c6d2886fc23da,full_curve,grad_cam_plus_plus,deletion,91.945667
+resnet50,mps,21b22e5c6d2886fc23da,full_curve,grad_cam_plus_plus,insertion,89.091541
+resnet50,mps,15fa05b10e3a392cb175,map_generation,grad_cam + grad_cam_plus_plus,both_maps,14.993459
+resnet50,mps,15fa05b10e3a392cb175,full_curve,grad_cam,deletion,90.158125
+resnet50,mps,15fa05b10e3a392cb175,full_curve,grad_cam,insertion,88.981166
+resnet50,mps,15fa05b10e3a392cb175,full_curve,grad_cam_plus_plus,deletion,91.185542
+resnet50,mps,15fa05b10e3a392cb175,full_curve,grad_cam_plus_plus,insertion,89.689917
+resnet50,mps,598f2d28c9a16dd6dc08,map_generation,grad_cam + grad_cam_plus_plus,both_maps,15.251125
+resnet50,mps,598f2d28c9a16dd6dc08,full_curve,grad_cam,deletion,90.495708
+resnet50,mps,598f2d28c9a16dd6dc08,full_curve,grad_cam,insertion,88.830375
+resnet50,mps,598f2d28c9a16dd6dc08,full_curve,grad_cam_plus_plus,deletion,91.238333
+resnet50,mps,598f2d28c9a16dd6dc08,full_curve,grad_cam_plus_plus,insertion,89.800417
+resnet50,mps,1ccb84f972109d50d7a7,map_generation,grad_cam + grad_cam_plus_plus,both_maps,15.295625
+resnet50,mps,1ccb84f972109d50d7a7,full_curve,grad_cam,deletion,90.186458
+resnet50,mps,1ccb84f972109d50d7a7,full_curve,grad_cam,insertion,88.844666
+resnet50,mps,1ccb84f972109d50d7a7,full_curve,grad_cam_plus_plus,deletion,89.324667
+resnet50,mps,1ccb84f972109d50d7a7,full_curve,grad_cam_plus_plus,insertion,88.650417
+resnet50,mps,cc15f9e339a4f9e646ce,map_generation,grad_cam + grad_cam_plus_plus,both_maps,14.79325
+resnet50,mps,cc15f9e339a4f9e646ce,full_curve,grad_cam,deletion,88.834125
+resnet50,mps,cc15f9e339a4f9e646ce,full_curve,grad_cam,insertion,86.245334
+resnet50,mps,cc15f9e339a4f9e646ce,full_curve,grad_cam_plus_plus,deletion,87.434208
+resnet50,mps,cc15f9e339a4f9e646ce,full_curve,grad_cam_plus_plus,insertion,86.546792
+resnet50,mps,da0dcdc89c5182ac40c3,map_generation,grad_cam + grad_cam_plus_plus,both_maps,15.619584
+resnet50,mps,da0dcdc89c5182ac40c3,full_curve,grad_cam,deletion,88.852792
+resnet50,mps,da0dcdc89c5182ac40c3,full_curve,grad_cam,insertion,86.235708
+resnet50,mps,da0dcdc89c5182ac40c3,full_curve,grad_cam_plus_plus,deletion,87.209917
+resnet50,mps,da0dcdc89c5182ac40c3,full_curve,grad_cam_plus_plus,insertion,86.083292
+resnet50,mps,bead155b78016141b5c9,map_generation,grad_cam + grad_cam_plus_plus,both_maps,14.034375
+resnet50,mps,bead155b78016141b5c9,full_curve,grad_cam,deletion,87.175625
+resnet50,mps,bead155b78016141b5c9,full_curve,grad_cam,insertion,86.1245
+resnet50,mps,bead155b78016141b5c9,full_curve,grad_cam_plus_plus,deletion,88.978959
+resnet50,mps,bead155b78016141b5c9,full_curve,grad_cam_plus_plus,insertion,87.74075
+resnet50,mps,412ff93c6b18ed65d9d0,map_generation,grad_cam + grad_cam_plus_plus,both_maps,14.889958
+resnet50,mps,412ff93c6b18ed65d9d0,full_curve,grad_cam,deletion,89.597834
+resnet50,mps,412ff93c6b18ed65d9d0,full_curve,grad_cam,insertion,88.817291
+resnet50,mps,412ff93c6b18ed65d9d0,full_curve,grad_cam_plus_plus,deletion,94.788875
+resnet50,mps,412ff93c6b18ed65d9d0,full_curve,grad_cam_plus_plus,insertion,89.643541
+resnet50,mps,c3bf64bb2408416a0a7d,map_generation,grad_cam + grad_cam_plus_plus,both_maps,14.865375
+resnet50,mps,c3bf64bb2408416a0a7d,full_curve,grad_cam,deletion,90.120042
+resnet50,mps,c3bf64bb2408416a0a7d,full_curve,grad_cam,insertion,88.5515
+resnet50,mps,c3bf64bb2408416a0a7d,full_curve,grad_cam_plus_plus,deletion,91.655667
+resnet50,mps,c3bf64bb2408416a0a7d,full_curve,grad_cam_plus_plus,insertion,89.38525
+deit_small,mps,e67c53a434516e1674b3,map_generation,raw_attention + attention_rollout,both_maps,30.713333
+deit_small,mps,e67c53a434516e1674b3,full_curve,raw_attention,deletion,70.001709
+deit_small,mps,e67c53a434516e1674b3,full_curve,raw_attention,insertion,67.562959
+deit_small,mps,e67c53a434516e1674b3,full_curve,attention_rollout,deletion,68.244
+deit_small,mps,e67c53a434516e1674b3,full_curve,attention_rollout,insertion,67.366375
+deit_small,mps,21b22e5c6d2886fc23da,map_generation,raw_attention + attention_rollout,both_maps,30.223167
+deit_small,mps,21b22e5c6d2886fc23da,full_curve,raw_attention,deletion,68.63675
+deit_small,mps,21b22e5c6d2886fc23da,full_curve,raw_attention,insertion,67.275541
+deit_small,mps,21b22e5c6d2886fc23da,full_curve,attention_rollout,deletion,68.742667
+deit_small,mps,21b22e5c6d2886fc23da,full_curve,attention_rollout,insertion,67.23675
+deit_small,mps,15fa05b10e3a392cb175,map_generation,raw_attention + attention_rollout,both_maps,31.3135
+deit_small,mps,15fa05b10e3a392cb175,full_curve,raw_attention,deletion,68.902208
+deit_small,mps,15fa05b10e3a392cb175,full_curve,raw_attention,insertion,67.151084
+deit_small,mps,15fa05b10e3a392cb175,full_curve,attention_rollout,deletion,68.705959
+deit_small,mps,15fa05b10e3a392cb175,full_curve,attention_rollout,insertion,67.032792
+deit_small,mps,598f2d28c9a16dd6dc08,map_generation,raw_attention + attention_rollout,both_maps,30.954542
+deit_small,mps,598f2d28c9a16dd6dc08,full_curve,raw_attention,deletion,68.772584
+deit_small,mps,598f2d28c9a16dd6dc08,full_curve,raw_attention,insertion,67.153292
+deit_small,mps,598f2d28c9a16dd6dc08,full_curve,attention_rollout,deletion,68.001084
+deit_small,mps,598f2d28c9a16dd6dc08,full_curve,attention_rollout,insertion,66.641
+deit_small,mps,1ccb84f972109d50d7a7,map_generation,raw_attention + attention_rollout,both_maps,30.875916
+deit_small,mps,1ccb84f972109d50d7a7,full_curve,raw_attention,deletion,68.414791
+deit_small,mps,1ccb84f972109d50d7a7,full_curve,raw_attention,insertion,66.670667
+deit_small,mps,1ccb84f972109d50d7a7,full_curve,attention_rollout,deletion,67.830125
+deit_small,mps,1ccb84f972109d50d7a7,full_curve,attention_rollout,insertion,66.685167
+deit_small,mps,cc15f9e339a4f9e646ce,map_generation,raw_attention + attention_rollout,both_maps,29.607333
+deit_small,mps,cc15f9e339a4f9e646ce,full_curve,raw_attention,deletion,68.4375
+deit_small,mps,cc15f9e339a4f9e646ce,full_curve,raw_attention,insertion,66.803792
+deit_small,mps,cc15f9e339a4f9e646ce,full_curve,attention_rollout,deletion,67.953416
+deit_small,mps,cc15f9e339a4f9e646ce,full_curve,attention_rollout,insertion,66.844917
+deit_small,mps,da0dcdc89c5182ac40c3,map_generation,raw_attention + attention_rollout,both_maps,30.353709
+deit_small,mps,da0dcdc89c5182ac40c3,full_curve,raw_attention,deletion,68.565125
+deit_small,mps,da0dcdc89c5182ac40c3,full_curve,raw_attention,insertion,67.026
+deit_small,mps,da0dcdc89c5182ac40c3,full_curve,attention_rollout,deletion,68.247667
+deit_small,mps,da0dcdc89c5182ac40c3,full_curve,attention_rollout,insertion,67.016792
+deit_small,mps,bead155b78016141b5c9,map_generation,raw_attention + attention_rollout,both_maps,31.194917
+deit_small,mps,bead155b78016141b5c9,full_curve,raw_attention,deletion,68.341792
+deit_small,mps,bead155b78016141b5c9,full_curve,raw_attention,insertion,66.683959
+deit_small,mps,bead155b78016141b5c9,full_curve,attention_rollout,deletion,67.939875
+deit_small,mps,bead155b78016141b5c9,full_curve,attention_rollout,insertion,66.899375
+deit_small,mps,412ff93c6b18ed65d9d0,map_generation,raw_attention + attention_rollout,both_maps,30.687416
+deit_small,mps,412ff93c6b18ed65d9d0,full_curve,raw_attention,deletion,68.318667
+deit_small,mps,412ff93c6b18ed65d9d0,full_curve,raw_attention,insertion,66.948416
+deit_small,mps,412ff93c6b18ed65d9d0,full_curve,attention_rollout,deletion,69.039417
+deit_small,mps,412ff93c6b18ed65d9d0,full_curve,attention_rollout,insertion,69.430167
+deit_small,mps,c3bf64bb2408416a0a7d,map_generation,raw_attention + attention_rollout,both_maps,30.580041
+deit_small,mps,c3bf64bb2408416a0a7d,full_curve,raw_attention,deletion,68.126959
+deit_small,mps,c3bf64bb2408416a0a7d,full_curve,raw_attention,insertion,67.010209
+deit_small,mps,c3bf64bb2408416a0a7d,full_curve,attention_rollout,deletion,68.665291
+deit_small,mps,c3bf64bb2408416a0a7d,full_curve,attention_rollout,insertion,68.241584

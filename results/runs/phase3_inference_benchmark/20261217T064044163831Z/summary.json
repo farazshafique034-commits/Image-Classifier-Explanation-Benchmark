@@ -1,0 +1,48 @@
+{
+  "config_sha256": "3b55846711be7d72edf0a18b646b86edbbab24bf5330b664371e9553a6d0be5d",
+  "memory_scope": "process RSS and active accelerator tensor snapshots",
+  "models": {
+    "deit_small": {
+      "after_timing": {
+        "accelerator_tensor_bytes": 101076480,
+        "process_rss_bytes": 643465216
+      },
+      "after_warmup": {
+        "accelerator_tensor_bytes": 101076480,
+        "process_rss_bytes": 643301376
+      },
+      "batch_size": 1,
+      "device": "mps",
+      "fallback_reason": null,
+      "median_ms": 9.278770999999999,
+      "p90_ms": 9.9528,
+      "repeats_per_image": 3,
+      "timed_forward_passes": 30,
+      "unique_images": 10,
+      "warmup_forward_passes": 3
+    },
+    "resnet50": {
+      "after_timing": {
+        "accelerator_tensor_bytes": 108540928,
+        "process_rss_bytes": 646004736
+      },
+      "after_warmup": {
+        "accelerator_tensor_bytes": 108540928,
+        "process_rss_bytes": 645283840
+      },
+      "batch_size": 1,
+      "device": "mps",
+      "fallback_reason": null,
+      "median_ms": 10.987229,
+      "p90_ms": 11.0484462,
+      "repeats_per_image": 3,
+      "timed_forward_passes": 30,
+      "unique_images": 10,
+      "warmup_forward_passes": 3
+    }
+  },
+  "pilot_manifest_sha256": "17feb445a8dac83d17dfd12d9b4a2432184ca126e2c23cf8ba5b079f576b9362",
+  "run_id": "20261217T064044163831Z",
+  "source_baseline": "results/runs/phase3_baseline/5a0558b68579ada4/summary.json",
+  "timing_scope": "warm forward pass, preprocessed inputs already on device"
+}

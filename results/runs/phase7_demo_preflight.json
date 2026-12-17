@@ -1,0 +1,82 @@
+{
+  "a_center": [
+    8,
+    11
+  ],
+  "b_center": [
+    11,
+    4
+  ],
+  "checked_at_utc": "2026-12-17T07:37:52.307641+00:00",
+  "checks": [
+    "Local checkpoints loaded with outbound Python connections blocked",
+    "Fresh PNG crop matched sample preprocessing and invalid bytes were rejected",
+    "Four heatmaps passed grid, ranking, and transparent PNG checks",
+    "Both classifiers scored equal-area A/B masks for the fixed golf-ball class"
+  ],
+  "fill": "development_mean_rgb",
+  "image_id": "412ff93c6b18ed65d9d0",
+  "model_results": [
+    {
+      "a_change_pp": -14.238148927688599,
+      "a_probability": 0.8482585549354553,
+      "b_change_pp": 0.5895495414733887,
+      "b_probability": 0.9965355396270752,
+      "checkpoint": "IMAGENET1K_V1",
+      "device": "mps",
+      "maps": {
+        "grad_cam": {
+          "native_grid": [
+            7,
+            7
+          ],
+          "png_mode": "RGBA"
+        },
+        "grad_cam_plus_plus": {
+          "native_grid": [
+            7,
+            7
+          ],
+          "png_mode": "RGBA"
+        }
+      },
+      "model": "ResNet-50",
+      "original_probability": 0.9906400442123413,
+      "patches_per_region": 29
+    },
+    {
+      "a_change_pp": -12.646037340164185,
+      "a_probability": 0.7697411775588989,
+      "b_change_pp": -12.877565622329712,
+      "b_probability": 0.7674258947372437,
+      "checkpoint": "deit_small_patch16_224.fb_in1k",
+      "device": "mps",
+      "maps": {
+        "attention_rollout": {
+          "native_grid": [
+            14,
+            14
+          ],
+          "png_mode": "RGBA"
+        },
+        "raw_attention": {
+          "native_grid": [
+            14,
+            14
+          ],
+          "png_mode": "RGBA"
+        }
+      },
+      "model": "DeiT-Small",
+      "original_probability": 0.8962015509605408,
+      "patches_per_region": 29
+    }
+  ],
+  "patch_size_px": 16,
+  "patches_per_region": 29,
+  "presenter_figure": "results/figures/presenter_golf_ball_case.png",
+  "resnet_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+  "status": "passed",
+  "study_sha256": "c997af87f6adc7329b95b8839a148d248bebe8cbb3181702dbc7e081264acc93",
+  "target_label": "golf ball"
+}

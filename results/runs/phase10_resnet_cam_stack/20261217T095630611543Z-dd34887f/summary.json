@@ -1,0 +1,52 @@
+{
+  "created_at_utc": "2026-12-17T09:56:30.611543+00:00",
+  "image_id": "412ff93c6b18ed65d9d0",
+  "image_sha256": "1cb21450e5b8ca9bf9a60a6826f662ac448595a343ec1eef1c41c4213bb6c0f4",
+  "model": "resnet50",
+  "checkpoint": "IMAGENET1K_V1",
+  "device": "mps",
+  "stage_model_source": "Project classifier",
+  "fallback_reason": null,
+  "target_index": 574,
+  "target_label": "golf ball",
+  "target_source": "pilot ImageNet class",
+  "original_top1_index": 574,
+  "maximum_logit_difference": 0.0,
+  "display_normalization": "each stage divided by its own positive maximum",
+  "stages": {
+    "layer1": {
+      "native_shape": [
+        56,
+        56
+      ],
+      "raw_max": 0.006438758224248886
+    },
+    "layer2": {
+      "native_shape": [
+        28,
+        28
+      ],
+      "raw_max": 0.019996872171759605
+    },
+    "layer3": {
+      "native_shape": [
+        14,
+        14
+      ],
+      "raw_max": 0.07387353479862213
+    },
+    "layer4": {
+      "native_shape": [
+        7,
+        7
+      ],
+      "raw_max": 0.7920387387275696
+    }
+  },
+  "configuration_sha256": "3b55846711be7d72edf0a18b646b86edbbab24bf5330b664371e9553a6d0be5d",
+  "versions": {
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "plotly": "7.2.0"
+  }
+}

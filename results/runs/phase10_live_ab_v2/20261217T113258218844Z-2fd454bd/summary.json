@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "created_at_utc": "2026-12-17T11:32:58.218844+00:00",
+  "case_id": "ad0522f00a6195e98e4cab3a48a29e31e806110085306841ee195c3f69ca43f4",
+  "explanation_method": "grad_cam",
+  "explanation_model": "resnet50",
+  "scoring_grid_side": 14,
+  "handoff": {
+    "id": "95571621ec34437fab241c6c737ab78d",
+    "case_id": "ad0522f00a6195e98e4cab3a48a29e31e806110085306841ee195c3f69ca43f4",
+    "a": [
+      5,
+      3
+    ],
+    "b": [
+      8,
+      10
+    ]
+  },
+  "development_rgb_mean_0_to_1": [
+    0.46618228385104044,
+    0.45530156593887555,
+    0.4241742087459984
+  ],
+  "blur_radius_px": 5,
+  "csv": "region_comparison.csv",
+  "figure": "region_comparison.png",
+  "rows": [
+    {
+      "image_sha256": "395675d59054a464c6e8ac942ee094181650d077780e367d3bdaa921fe45354a",
+      "model": "ResNet-50",
+      "checkpoint": "IMAGENET1K_V1",
+      "device": "mps",
+      "case_target": "banana",
+      "target_index": 954,
+      "fill": "development_mean_rgb",
+      "radius_in_patches": 0,
+      "patch_size_px": 16,
+      "patches_per_region": 1,
+      "patches_in_overlap": 0,
+      "a_row": 5,
+      "a_column": 3,
+      "b_row": 8,
+      "b_column": 10,
+      "a_patch_indices_row_major": "[58]",
+      "b_patch_indices_row_major": "[107]",
+      "original_probability": 0.7447101473808289,
+      "a_probability": 0.491542786359787,
+      "b_probability": 0.5639508962631226,
+      "a_change_pp": -25.316736102104187,
+      "b_change_pp": -18.07592511177063,
+      "fallback_reason": "",
+      "configuration_sha256": "3b55846711be7d72edf0a18b646b86edbbab24bf5330b664371e9553a6d0be5d",
+      "explanation_model": "resnet50",
+      "explanation_method": "grad_cam",
+      "explanation_checkpoint": "IMAGENET1K_V1",
+      "explanation_device": "mps",
+      "handoff_id": "95571621ec34437fab241c6c737ab78d"
+    }
+  ]
+}

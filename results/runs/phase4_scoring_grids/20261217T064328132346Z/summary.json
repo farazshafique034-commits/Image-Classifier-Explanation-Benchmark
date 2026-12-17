@@ -1,0 +1,14 @@
+{
+  "cnn_summary": "results/runs/phase4_cnn/20261217T064044163831Z/summary.json",
+  "config_sha256": "3b55846711be7d72edf0a18b646b86edbbab24bf5330b664371e9553a6d0be5d",
+  "crop_size": 224,
+  "deit_summary": "results/runs/phase4_deit/20261217T064328132346Z/summary.json",
+  "flat_grids": 0,
+  "patch_size": 16,
+  "pilot_images": 10,
+  "pilot_manifest_sha256": "17feb445a8dac83d17dfd12d9b4a2432184ca126e2c23cf8ba5b079f576b9362",
+  "run_id": "20261217T064328132346Z",
+  "scoring_grids": 40,
+  "scoring_index": "results/runs/phase4_scoring_grids/20261217T064328132346Z/scoring_index.csv",
+  "source_baseline": "results/runs/phase3_baseline/5a0558b68579ada4/summary.json"
+}

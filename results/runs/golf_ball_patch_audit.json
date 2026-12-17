@@ -1,0 +1,61 @@
+{
+  "fill": "development_mean_rgb",
+  "image_id": "412ff93c6b18ed65d9d0",
+  "models": {
+    "deit_small": {
+      "A_drop_percentage_points": -0.10727047920227051,
+      "A_target_probability": 0.8972742557525635,
+      "B_drop_percentage_points": -0.11267662048339844,
+      "B_target_probability": 0.8973283171653748,
+      "checkpoint": "deit_small_patch16_224.fb_in1k",
+      "device": "mps",
+      "max_parity_error": 1.817941665649414e-06,
+      "native_shapes": {
+        "attention_rollout": [
+          14,
+          14
+        ],
+        "raw_attention": [
+          14,
+          14
+        ]
+      },
+      "original_target_probability": 0.8962015509605408,
+      "top1_label": "golf ball"
+    },
+    "resnet50": {
+      "A_drop_percentage_points": -0.5968213081359863,
+      "A_target_probability": 0.9966082572937012,
+      "B_drop_percentage_points": -0.10781288146972656,
+      "B_target_probability": 0.9917181730270386,
+      "checkpoint": "IMAGENET1K_V1",
+      "device": "mps",
+      "max_parity_error": 1.1920928955078125e-07,
+      "native_shapes": {
+        "grad_cam": [
+          7,
+          7
+        ],
+        "grad_cam_plus_plus": [
+          7,
+          7
+        ]
+      },
+      "original_target_probability": 0.9906400442123413,
+      "top1_label": "golf ball"
+    }
+  },
+  "patch_size_px": 16,
+  "positions_1_based": {
+    "A_ball": [
+      8,
+      11
+    ],
+    "B_background": [
+      11,
+      1
+    ]
+  },
+  "target_index": 574,
+  "target_label": "golf ball"
+}

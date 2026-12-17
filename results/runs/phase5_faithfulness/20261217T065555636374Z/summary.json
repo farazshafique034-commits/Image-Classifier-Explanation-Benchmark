@@ -1,0 +1,543 @@
+{
+  "baseline_summary_sha256": "caa5a8a6f6e98c9e622aaf8c64be1e1e9c8e48ccc079b696b63b833fde343d53",
+  "batch_size": 8,
+  "confidence_interval": "image-level percentile bootstrap stratified by true class",
+  "config_sha256": "3b55846711be7d72edf0a18b646b86edbbab24bf5330b664371e9553a6d0be5d",
+  "control_summary": [
+    {
+      "ci_high": 0.1613704854948255,
+      "ci_low": 0.05448037974322274,
+      "condition": "fill_swap",
+      "control": "random",
+      "mean": 0.10794744713628732,
+      "method": "attention_rollout",
+      "mode": "deletion",
+      "model": "deit_small",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.17373334923165012,
+      "ci_low": 0.11246634208181451,
+      "condition": "fill_swap",
+      "control": "random",
+      "mean": 0.14364371519896804,
+      "method": "raw_attention",
+      "mode": "deletion",
+      "model": "deit_small",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.15473635816107154,
+      "ci_low": 0.08907835925399435,
+      "condition": "primary",
+      "control": "random",
+      "mean": 0.12207592054951895,
+      "method": "attention_rollout",
+      "mode": "deletion",
+      "model": "deit_small",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.20701949981227433,
+      "ci_low": 0.16191600393634945,
+      "condition": "primary",
+      "control": "random",
+      "mean": 0.18362573149712386,
+      "method": "raw_attention",
+      "mode": "deletion",
+      "model": "deit_small",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.0724420683524873,
+      "ci_low": -0.006142023092154768,
+      "condition": "fill_swap",
+      "control": "random",
+      "mean": 0.03252124640618796,
+      "method": "attention_rollout",
+      "mode": "insertion",
+      "model": "deit_small",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.06304217522624529,
+      "ci_low": 0.006204335876746291,
+      "condition": "fill_swap",
+      "control": "random",
+      "mean": 0.03480060811190281,
+      "method": "raw_attention",
+      "mode": "insertion",
+      "model": "deit_small",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.06400638626937394,
+      "ci_low": 0.016227466444380858,
+      "condition": "primary",
+      "control": "random",
+      "mean": 0.0401443252699006,
+      "method": "attention_rollout",
+      "mode": "insertion",
+      "model": "deit_small",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.08006602070194459,
+      "ci_low": 0.03816767946214493,
+      "condition": "primary",
+      "control": "random",
+      "mean": 0.05923061644543819,
+      "method": "raw_attention",
+      "mode": "insertion",
+      "model": "deit_small",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.10556710954693979,
+      "ci_low": 0.005331360358261895,
+      "condition": "fill_swap",
+      "control": "random",
+      "mean": 0.055377071425813156,
+      "method": "grad_cam",
+      "mode": "deletion",
+      "model": "resnet50",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.10577867853166882,
+      "ci_low": 0.008214385005303724,
+      "condition": "fill_swap",
+      "control": "random",
+      "mean": 0.05646816993586036,
+      "method": "grad_cam_plus_plus",
+      "mode": "deletion",
+      "model": "resnet50",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.03801087821226735,
+      "ci_low": 0.0008674611495439353,
+      "condition": "primary",
+      "control": "random",
+      "mean": 0.019785078220268294,
+      "method": "grad_cam",
+      "mode": "deletion",
+      "model": "resnet50",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.03691954185847807,
+      "ci_low": -0.0011318033332209378,
+      "condition": "primary",
+      "control": "random",
+      "mean": 0.01828528812100532,
+      "method": "grad_cam_plus_plus",
+      "mode": "deletion",
+      "model": "resnet50",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.5261566353189386,
+      "ci_low": 0.46618121371336707,
+      "condition": "fill_swap",
+      "control": "random",
+      "mean": 0.4953968278964099,
+      "method": "grad_cam",
+      "mode": "insertion",
+      "model": "resnet50",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.5063398729517489,
+      "ci_low": 0.43849636656754476,
+      "condition": "fill_swap",
+      "control": "random",
+      "mean": 0.4718503124021681,
+      "method": "grad_cam_plus_plus",
+      "mode": "insertion",
+      "model": "resnet50",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.37273110705585893,
+      "ci_low": 0.30038443629137257,
+      "condition": "primary",
+      "control": "random",
+      "mean": 0.3366290994476498,
+      "method": "grad_cam",
+      "mode": "insertion",
+      "model": "resnet50",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.36571963135614877,
+      "ci_low": 0.29068748473713374,
+      "condition": "primary",
+      "control": "random",
+      "mean": 0.3277220194872336,
+      "method": "grad_cam_plus_plus",
+      "mode": "insertion",
+      "model": "resnet50",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.08344742901355821,
+      "ci_low": -0.021012272853455066,
+      "condition": "fill_swap",
+      "control": "center",
+      "mean": 0.030556810613280527,
+      "method": "attention_rollout",
+      "mode": "deletion",
+      "model": "deit_small",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.10390407457271743,
+      "ci_low": 0.029508809818857208,
+      "condition": "fill_swap",
+      "control": "center",
+      "mean": 0.06625307867596125,
+      "method": "raw_attention",
+      "mode": "deletion",
+      "model": "deit_small",
+      "paired_images": 20
+    },
+    {
+      "ci_high": -0.02754447538270317,
+      "ci_low": -0.09458075002023196,
+      "condition": "primary",
+      "control": "center",
+      "mean": -0.06196184139582626,
+      "method": "attention_rollout",
+      "mode": "deletion",
+      "model": "deit_small",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.019620691803694464,
+      "ci_low": -0.02046600579276434,
+      "condition": "primary",
+      "control": "center",
+      "mean": -0.0004120304482213642,
+      "method": "raw_attention",
+      "mode": "deletion",
+      "model": "deit_small",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.11709300023816542,
+      "ci_low": 0.04340886349241637,
+      "condition": "fill_swap",
+      "control": "center",
+      "mean": 0.08013897684301755,
+      "method": "attention_rollout",
+      "mode": "insertion",
+      "model": "deit_small",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.1131546096013461,
+      "ci_low": 0.05228918832103326,
+      "condition": "fill_swap",
+      "control": "center",
+      "mean": 0.08241833854873239,
+      "method": "raw_attention",
+      "mode": "insertion",
+      "model": "deit_small",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.028830889076030382,
+      "ci_low": -0.01580989274216512,
+      "condition": "primary",
+      "control": "center",
+      "mean": 0.0065986192285604995,
+      "method": "attention_rollout",
+      "mode": "insertion",
+      "model": "deit_small",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.04963880396037614,
+      "ci_low": 0.0014941271435436614,
+      "condition": "primary",
+      "control": "center",
+      "mean": 0.025684910404098094,
+      "method": "raw_attention",
+      "mode": "insertion",
+      "model": "deit_small",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.08927385465968032,
+      "ci_low": 0.018272473472412083,
+      "condition": "fill_swap",
+      "control": "center",
+      "mean": 0.05406155879562795,
+      "method": "grad_cam",
+      "mode": "deletion",
+      "model": "resnet50",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.08958935690387396,
+      "ci_low": 0.020499108911853404,
+      "condition": "fill_swap",
+      "control": "center",
+      "mean": 0.05515265730567515,
+      "method": "grad_cam_plus_plus",
+      "mode": "deletion",
+      "model": "resnet50",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.08904469329790582,
+      "ci_low": 0.047928079993522735,
+      "condition": "primary",
+      "control": "center",
+      "mean": 0.06888791860347207,
+      "method": "grad_cam",
+      "mode": "deletion",
+      "model": "resnet50",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.08812681258310655,
+      "ci_low": 0.045591260142704836,
+      "condition": "primary",
+      "control": "center",
+      "mean": 0.0673881285042091,
+      "method": "grad_cam_plus_plus",
+      "mode": "deletion",
+      "model": "resnet50",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.21961340569510285,
+      "ci_low": 0.0990558377889111,
+      "condition": "fill_swap",
+      "control": "center",
+      "mean": 0.15908318606858635,
+      "method": "grad_cam",
+      "mode": "insertion",
+      "model": "resnet50",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.1939809427954438,
+      "ci_low": 0.07771437806241112,
+      "condition": "fill_swap",
+      "control": "center",
+      "mean": 0.13553667057434463,
+      "method": "grad_cam_plus_plus",
+      "mode": "insertion",
+      "model": "resnet50",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.13402313913904937,
+      "ci_low": 0.06676648550069293,
+      "condition": "primary",
+      "control": "center",
+      "mean": 0.09816461645186979,
+      "method": "grad_cam",
+      "mode": "insertion",
+      "model": "resnet50",
+      "paired_images": 50
+    },
+    {
+      "ci_high": 0.12792260636094116,
+      "ci_low": 0.05460944927806846,
+      "condition": "primary",
+      "control": "center",
+      "mean": 0.08925753649145361,
+      "method": "grad_cam_plus_plus",
+      "mode": "insertion",
+      "model": "resnet50",
+      "paired_images": 50
+    }
+  ],
+  "devices": {
+    "deit_small": {
+      "device": "mps",
+      "fallback_reason": null
+    },
+    "resnet50": {
+      "device": "mps",
+      "fallback_reason": null
+    }
+  },
+  "evaluation": {
+    "bootstrap_replicates": 2000,
+    "confidence_level": 0.95,
+    "deletion_fill": "development_mean_rgb",
+    "insertion_blur_radius_px": 5,
+    "insertion_fill": "gaussian_blur",
+    "mask_percentages": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "patch_size": 16,
+    "random_seeds": [
+      375,
+      376,
+      377
+    ],
+    "target": "original_top1"
+  },
+  "evaluation_source_sha256": "f1ee7837ea4f5abcde8cefa7756be38f8ba0f26f0774480c5ec60841774b9c02",
+  "excluded_maps": [],
+  "fill_rgb": [
+    0.46618228385104044,
+    0.45530156593887555,
+    0.4241742087459984
+  ],
+  "fill_sensitivity_summary": [
+    {
+      "ci_high": 0.05515901963749956,
+      "ci_low": -0.010206829375767425,
+      "mean": 0.023659507387496052,
+      "mode": "deletion",
+      "model": "deit_small",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.003420400304638771,
+      "ci_low": -0.044920940708184295,
+      "mean": -0.02060238877618165,
+      "mode": "insertion",
+      "model": "deit_small",
+      "paired_images": 20
+    },
+    {
+      "ci_high": 0.009003262790910523,
+      "ci_low": -0.0027436372184602496,
+      "mean": 0.0032278572590276732,
+      "mode": "deletion",
+      "model": "resnet50",
+      "paired_images": 20
+    },
+    {
+      "ci_high": -0.005131889883020762,
+      "ci_low": -0.03391728309749868,
+      "mean": -0.01997656175146996,
+      "mode": "insertion",
+      "model": "resnet50",
+      "paired_images": 20
+    }
+  ],
+  "fill_swap_images": 20,
+  "fill_swap_manifest_sha256": "99ac96195a57c48ab92ecc3a3ebe0d84412f8ef3a2057454567b8d618585c097",
+  "fill_swap_winner_reversals": 26,
+  "manifest_sha256": "51a16f882f9d7a14ad01cbe0db41dd84f8b51f1dace7ed3844b597fc05bbd083",
+  "paired_summary": [
+    {
+      "candidate": "attention_rollout",
+      "ci_high": 0.00492607650173515,
+      "ci_low": -0.07730567158516775,
+      "condition": "fill_swap",
+      "mean": -0.035696268062680725,
+      "mode": "deletion",
+      "model": "deit_small",
+      "paired_images": 20,
+      "reference": "raw_attention"
+    },
+    {
+      "candidate": "attention_rollout",
+      "ci_high": -0.03417786711017727,
+      "ci_low": -0.08906301404043743,
+      "condition": "primary",
+      "mean": -0.061549810947604894,
+      "mode": "deletion",
+      "model": "deit_small",
+      "paired_images": 50,
+      "reference": "raw_attention"
+    },
+    {
+      "candidate": "attention_rollout",
+      "ci_high": 0.024603948951629,
+      "ci_low": -0.0287227218177906,
+      "condition": "fill_swap",
+      "mean": -0.0022793617057148517,
+      "mode": "insertion",
+      "model": "deit_small",
+      "paired_images": 20,
+      "reference": "raw_attention"
+    },
+    {
+      "candidate": "attention_rollout",
+      "ci_high": 0.0016472491216708578,
+      "ci_low": -0.04288579850703094,
+      "condition": "primary",
+      "mean": -0.019086291175537593,
+      "mode": "insertion",
+      "model": "deit_small",
+      "paired_images": 50,
+      "reference": "raw_attention"
+    },
+    {
+      "candidate": "grad_cam_plus_plus",
+      "ci_high": 0.004844802302405504,
+      "ci_low": -0.0026046290266838546,
+      "condition": "fill_swap",
+      "mean": 0.001091098510047204,
+      "mode": "deletion",
+      "model": "resnet50",
+      "paired_images": 20,
+      "reference": "grad_cam"
+    },
+    {
+      "candidate": "grad_cam_plus_plus",
+      "ci_high": 0.0029599958395096467,
+      "ci_low": -0.005669812665834595,
+      "condition": "primary",
+      "mean": -0.0014997900992629722,
+      "mode": "deletion",
+      "model": "resnet50",
+      "paired_images": 50,
+      "reference": "grad_cam"
+    },
+    {
+      "candidate": "grad_cam_plus_plus",
+      "ci_high": -0.011964318593085856,
+      "ci_low": -0.03525346744978732,
+      "condition": "fill_swap",
+      "mean": -0.02354651549424174,
+      "mode": "insertion",
+      "model": "resnet50",
+      "paired_images": 20,
+      "reference": "grad_cam"
+    },
+    {
+      "candidate": "grad_cam_plus_plus",
+      "ci_high": 0.0006585350562928763,
+      "ci_low": -0.0181562503273838,
+      "condition": "primary",
+      "mean": -0.008907079960416174,
+      "mode": "insertion",
+      "model": "resnet50",
+      "paired_images": 50,
+      "reference": "grad_cam"
+    }
+  ],
+  "primary_contrast": {
+    "candidate": "attention_rollout",
+    "difference": "candidate_minus_reference",
+    "metric": "deletion_auc",
+    "model": "deit_small",
+    "reference": "raw_attention"
+  },
+  "protocol": "heldout_deletion_insertion_center_fill_swap_v1",
+  "source_baseline": "results/runs/phase3_baseline/5a0558b68579ada4/summary.json",
+  "split": "benchmark",
+  "study_images": 50
+}

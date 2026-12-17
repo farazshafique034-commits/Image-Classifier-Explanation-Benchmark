@@ -1,0 +1,65 @@
+# ICEB - Image Classifier Explanation Benchmark
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Development backups
+*.before_*.py
+*.before-*.py
+*.before_*.toml
+*.before-*.toml
+*.bak
+*.backup
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+
+# Operating system
+.DS_Store
+Thumbs.db
+._*
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+.cache/
+tmp/
+temp/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Local archives
+*.zip
+*.tar
+*.tar.gz
+
+
+# Downloaded raw datasets
+/data/raw/
+
+# Downloaded raw datasets
+/data/raw/

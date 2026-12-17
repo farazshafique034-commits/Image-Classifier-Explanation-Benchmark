@@ -1,0 +1,95 @@
+{
+  "auc_csv": "results/runs/phase5_deletion_pilot/20261217T064620220356Z/deletion_auc.csv",
+  "config_sha256": "3b55846711be7d72edf0a18b646b86edbbab24bf5330b664371e9553a6d0be5d",
+  "curve_points": 1100,
+  "curves_csv": "results/runs/phase5_deletion_pilot/20261217T064620220356Z/deletion_curves.csv",
+  "evaluation": {
+    "bootstrap_replicates": 2000,
+    "confidence_level": 0.95,
+    "deletion_fill": "development_mean_rgb",
+    "insertion_blur_radius_px": 5,
+    "insertion_fill": "gaussian_blur",
+    "mask_percentages": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "patch_size": 16,
+    "random_seeds": [
+      375,
+      376,
+      377
+    ],
+    "target": "original_top1"
+  },
+  "excluded_maps": [],
+  "fill_rgb_0_to_1": [
+    0.46618228385104044,
+    0.45530156593887555,
+    0.4241742087459984
+  ],
+  "methods": [
+    {
+      "images": 10,
+      "mean_deletion_auc": 0.35837995196493,
+      "mean_improvement_over_random": 0.10662717261161653,
+      "mean_random_auc": 0.4650071245765465,
+      "method": "attention_rollout",
+      "model": "deit_small"
+    },
+    {
+      "images": 10,
+      "mean_deletion_auc": 0.285785636644735,
+      "mean_improvement_over_random": 0.17922148793181153,
+      "mean_random_auc": 0.4650071245765465,
+      "method": "raw_attention",
+      "model": "deit_small"
+    },
+    {
+      "images": 10,
+      "mean_deletion_auc": 0.14085043411502127,
+      "mean_improvement_over_random": 0.021931463536164625,
+      "mean_random_auc": 0.1627818976511859,
+      "method": "grad_cam",
+      "model": "resnet50"
+    },
+    {
+      "images": 10,
+      "mean_deletion_auc": 0.15392903204337313,
+      "mean_improvement_over_random": 0.00885286560781276,
+      "mean_random_auc": 0.1627818976511859,
+      "method": "grad_cam_plus_plus",
+      "model": "resnet50"
+    }
+  ],
+  "models": {
+    "deit_small": {
+      "cached_or_measured_item_seconds": 3.3454392920007194,
+      "device": "mps",
+      "fallback_reason": null,
+      "maximum_baseline_probability_difference": 0.0
+    },
+    "resnet50": {
+      "cached_or_measured_item_seconds": 4.583574124000279,
+      "device": "mps",
+      "fallback_reason": null,
+      "maximum_baseline_probability_difference": 0.0
+    }
+  },
+  "overlay_gallery": "results/figures/phase4_pilot_overlays/20261217T064620220356Z/pilot_overlays.png",
+  "pilot_images": 10,
+  "pilot_manifest_sha256": "17feb445a8dac83d17dfd12d9b4a2432184ca126e2c23cf8ba5b079f576b9362",
+  "protocol": "phase5_deletion_pilot_v1",
+  "run_id": "20261217T064620220356Z",
+  "scoring_index_sha256": "e27c2043d4aed3551c19c86d0cc643f48c677a5f6dc27cf37d1bb061dcff9f00",
+  "source_baseline": "results/runs/phase3_baseline/5a0558b68579ada4/summary.json",
+  "source_scoring_summary": "results/runs/phase4_scoring_grids/20261217T064328132346Z/summary.json"
+}

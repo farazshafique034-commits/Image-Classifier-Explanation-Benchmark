@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image Classifier Explanation Benchmark (ICEB)</title>
+<style>
+:root {
+    color-scheme: dark;
+    --canvas: #0b111c;
+    --rail: #101a2a;
+    --surface: #162338;
+    --line: #324660;
+    --text: #f3f7fc;
+    --muted: #aebfd2;
+    --accent: #69e6d1;
+    --amber: #f7bb72;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--canvas); color: var(--text); }
+button, input { font: inherit; }
+.svg-library { position: absolute; width: 0; height: 0; overflow: hidden; }
+.shell {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 16.75rem minmax(0, 1fr);
+}
+.rail {
+    padding: 1.45rem 1rem;
+    border-right: 1px solid var(--line);
+    background: linear-gradient(165deg, #162238, var(--rail) 65%);
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+    padding: .75rem;
+    margin-bottom: 1.45rem;
+}
+.mark {
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    flex: 0 0 3rem;
+    border: 1px solid #5b9d9a;
+    border-radius: .8rem;
+    color: var(--accent);
+    background: linear-gradient(145deg, #213e50, #112134);
+    box-shadow: inset 0 1px #8fded44a, 0 3px #080f1a;
+    font-weight: 800;
+    letter-spacing: .06em;
+}
+.brand strong { display: block; font-size: .88rem; }
+.status, .group-label { color: var(--muted); }
+.nav-group + .nav-group { margin-top: 1.2rem; }
+.group-label {
+    margin: 0 0 .35rem .66rem;
+    font-size: .68rem;
+    font-weight: 750;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+.nav-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    width: 100%;
+    min-height: 2.55rem;
+    margin: .18rem 0;
+    padding: .44rem .62rem;
+    border: 1px solid transparent;
+    border-radius: .6rem;
+    background: transparent;
+    color: var(--muted);
+    text-align: left;
+    font-size: .86rem;
+    cursor: pointer;
+    transition: transform 160ms ease;
+}
+.nav-item svg {
+    width: 1.12rem;
+    height: 1.12rem;
+    flex: 0 0 1.12rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.nav-item:hover { transform: translateX(.15rem); color: var(--text); }
+.nav-item[aria-pressed="true"] {
+    color: var(--text);
+    border-color: #42657b;
+    background: linear-gradient(110deg, #233e53, #18293e);
+    box-shadow: inset 0 1px #ffffff20, 0 3px #0a1220;
+}
+.nav-item[aria-pressed="true"]::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .45rem;
+    bottom: .45rem;
+    width: 3px;
+    border-radius: 2px;
+    background: var(--accent);
+}
+.nav-item[aria-pressed="true"] svg { color: var(--accent); }
+.nav-item:focus-visible, .safe input:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+.rail-footer {
+    margin-top: 1.4rem;
+    padding: .85rem .55rem 0;
+    border-top: 1px solid var(--line);
+}
+.status { margin: 0 0 .65rem; font-size: .74rem; }
+.safe {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: .84rem;
+    cursor: pointer;
+}
+.safe input { width: 1rem; height: 1rem; accent-color: var(--accent); }
+main { padding: clamp(1rem, 4vw, 3.6rem); }
+.banner {
+    position: relative;
+    min-height: 14rem;
+    display: grid;
+    align-items: center;
+    grid-template-columns: minmax(0, 1.35fr) minmax(11rem, .75fr);
+    gap: .8rem;
+    padding: clamp(1.25rem, 4vw, 3rem);
+    overflow: hidden;
+    border: 1px solid #3d5573;
+    border-radius: 1.25rem;
+    background:
+        radial-gradient(ellipse at 88% 22%, #224663, transparent 59%),
+        linear-gradient(125deg, #152236, #111b2d 63%);
+    box-shadow: inset 0 1px #ffffff22, 0 6px #080f1a;
+}
+.banner h1, .plain-title h1 {
+    margin: 0;
+    font-size: clamp(2rem, 4.4vw, 4rem);
+    line-height: 1.04;
+    letter-spacing: -.045em;
+}
+.tagline { max-width: 32rem; margin: .85rem 0 0; color: var(--muted); line-height: 1.5; }
+.art {
+    width: 100%;
+    max-width: 18rem;
+    justify-self: center;
+    overflow: visible;
+}
+.layer-motion {
+    animation: layer-lift 6s ease-in-out infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+}
+@keyframes layer-lift {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+.plain-title { display: none; }
+html[data-paused="true"] .layer-motion { animation-play-state: paused; }
+html[data-safe="true"] .banner { display: none; }
+html[data-safe="true"] .plain-title { display: block; }
+html[data-safe="true"] .rail { background: var(--rail); }
+html[data-safe="true"] .mark,
+html[data-safe="true"] .nav-item[aria-pressed="true"] {
+    background: var(--surface);
+    box-shadow: none;
+}
+html[data-safe="true"] .nav-item svg,
+html[data-safe="true"] .group-label { display: none; }
+html[data-safe="true"] .layer-motion { animation: none; }
+html[data-safe="true"] .nav-item { transition: none; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+    .layer-motion { animation: none; }
+    .nav-item { transition: none; transform: none; }
+}
+@media (max-width: 820px) {
+    .shell { grid-template-columns: 13rem minmax(0, 1fr); }
+    .banner { grid-template-columns: minmax(0, 1fr); }
+    .art { width: min(12rem, 72%); }
+}
+@media (max-width: 560px) {
+    .shell { grid-template-columns: minmax(0, 1fr); }
+    .rail { border-right: 0; border-bottom: 1px solid var(--line); }
+}
+</style>
+</head>
+<body>
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zM9 20v-6h6v6"/></symbol>
+    <symbol id="i-explain" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5M8 10.5h5m-2.5-2.5v5"/></symbol>
+    <symbol id="i-compare" viewBox="0 0 24 24"><rect x="3" y="5" width="7" height="14" rx="1"/><rect x="14" y="5" width="7" height="14" rx="1"/></symbol>
+    <symbol id="i-lab" viewBox="0 0 24 24"><path d="M9 3h6m-5 0v6l-5 8a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-8V3M8 14h8"/></symbol>
+    <symbol id="i-benchmark" viewBox="0 0 24 24"><path d="M4 4v16h16M8 16v-4m4 4V8m4 8v-6"/></symbol>
+    <symbol id="i-checks" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4 3 7 8 9 5-2 8-5 8-9V6zM12 8v4m0 4h.01"/></symbol>
+    <symbol id="i-present" viewBox="0 0 24 24"><path d="M3 4h18v12H3zM12 16v4m-4 0h8m-6-12 5 2-5 2z"/></symbol>
+    <symbol id="i-demo" viewBox="0 0 24 24"><path d="M4 6h3m3 0h10M4 12h3m3 0h10M4 18h3m3 0h10"/></symbol>
+    <symbol id="i-about" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 11v5m0-8h.01"/></symbol>
+</svg>
+<div class="shell">
+    <aside class="rail">
+        <div class="brand">
+            <span class="mark">ICEB</span>
+            <div><strong>Image Classifier Explanation Benchmark (ICEB)</strong></div>
+        </div>
+        <nav aria-label="Demo navigation">
+            <section class="nav-group" aria-label="Explore">
+                <p class="group-label">Explore</p>
+                <button class="nav-item" type="button" aria-pressed="true"><svg aria-hidden="true"><use href="#i-home"/></svg>Home</button>
+                <button class="nav-item" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-explain"/></svg>Explain</button>
+                <button class="nav-item" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-compare"/></svg>Compare</button>
+            </section>
+            <section class="nav-group" aria-label="Evaluate">
+                <p class="group-label">Evaluate</p>
+                <button class="nav-item" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-lab"/></svg>Experiment Lab</button>
+                <button class="nav-item" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-benchmark"/></svg>Benchmark Dashboard</button>
+                <button class="nav-item" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-checks"/></svg>Failures and Sanity Checks</button>
+            </section>
+            <section class="nav-group" aria-label="Present">
+                <p class="group-label">Present</p>
+                <button class="nav-item" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-present"/></svg>Presenter</button>
+                <button class="nav-item" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-demo"/></svg>Guided Demo</button>
+                <button class="nav-item" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-about"/></svg>About</button>
+            </section>
+        </nav>
+        <div class="rail-footer">
+            <p class="status">Saved run status · not available</p>
+            <label class="safe"><input id="safe-mode" type="checkbox"> Safe mode</label>
+        </div>
+    </aside>
+    <main>
+        <header class="banner">
+            <div>
+                <h1>Image Classifier Explanation Benchmark (ICEB)</h1>
+                <p class="tagline">Evaluate CNN and transformer explanations with controlled masking.</p>
+            </div>
+            <svg class="art" viewBox="0 0 300 215" aria-hidden="true">
+                <defs>
+                    <linearGradient id="terrain-surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
+                        <stop stop-color="#6bebd3"/>
+                        <stop offset=".48" stop-color="#377f9e"/>
+                        <stop offset=".78" stop-color="#42617c"/>
+                        <stop offset="1" stop-color="#f7bb72"/>
+                    </linearGradient>
+                </defs>
+                <path d="M25 141 145 85l128 43-120 57z" fill="#0b1729" stroke="#446581"/>
+                <path d="m25 141 128 44 120-57v10l-120 57-128-44z" fill="#081222" stroke="#34506a"/>
+                <path d="M25 113 145 57l128 43-120 57z" fill="#26415b" fill-opacity=".8" stroke="#6292a9"/>
+                <path d="m55 99 128 44m-97-59 128 44m-97-58 128 43M57 124l120-56m-88 67 120-56m-88 67 120-56"
+                      fill="none" stroke="#87a9ba" stroke-opacity=".56"/>
+                <g class="layer-motion">
+                    <path d="M25 84 145 28l128 43-120 57z" fill="url(#terrain-surface)" stroke="#8cd8d1"/>
+                    <path d="M58 85c27 8 47-16 70-17 30-1 37 23 71 15 15-4 28-5 42-2M84 95c24 4 39-13 63-13 23 0 29 16 52 12"
+                          fill="none" stroke="#e6ffee" stroke-opacity=".72" stroke-width="1.6"/>
+                    <circle cx="163" cy="67" r="4" fill="#ffe2ad"/>
+                </g>
+            </svg>
+        </header>
+        <header class="plain-title">
+            <h1>Image Classifier Explanation Benchmark (ICEB)</h1>
+        </header>
+    </main>
+</div>
+<script>
+const root = document.documentElement;
+const safe = document.querySelector("#safe-mode");
+const items = document.querySelectorAll(".nav-item");
+
+function updateSafeMode() {
+    root.dataset.safe = String(safe.checked);
+}
+
+function updateVisibility() {
+    root.dataset.paused = String(document.hidden);
+}
+
+safe.addEventListener("change", updateSafeMode);
+document.addEventListener("visibilitychange", updateVisibility);
+updateSafeMode();
+updateVisibility();
+
+for (const item of items) {
+    item.addEventListener("click", () => {
+        for (const candidate of items) {
+            candidate.setAttribute("aria-pressed", String(candidate === item));
+        }
+    });
+}
+</script>
+</body>
+</html>

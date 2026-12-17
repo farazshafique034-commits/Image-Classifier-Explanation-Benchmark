@@ -1,0 +1,40 @@
+schema_version = 1
+project = "AI375 Project 19"
+seed = 375
+
+[data]
+sample_report = "results/runs/phase2_part3_samples.json"
+manifest_dir = "data/manifests"
+resize_short_edge = 256
+crop_size = 224
+pilot_per_class = 1
+benchmark_per_class = 5
+fallback_per_class = 2
+development_per_class = 10
+
+[models.resnet50]
+checkpoint = "IMAGENET1K_V1"
+core_methods = ["grad_cam"]
+approved_extension = "grad_cam_plus_plus"
+
+[models.deit_small]
+checkpoint = "deit_small_patch16_224.fb_in1k"
+core_methods = ["raw_attention", "attention_rollout"]
+
+[evaluation]
+target = "original_top1"
+patch_size = 16
+mask_percentages = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+random_seeds = [375, 376, 377]
+deletion_fill = "development_mean_rgb"
+insertion_fill = "gaussian_blur"
+insertion_blur_radius_px = 5
+bootstrap_replicates = 2000
+confidence_level = 0.95
+
+[primary_contrast]
+model = "deit_small"
+metric = "deletion_auc"
+candidate = "attention_rollout"
+reference = "raw_attention"
+difference = "candidate_minus_reference"

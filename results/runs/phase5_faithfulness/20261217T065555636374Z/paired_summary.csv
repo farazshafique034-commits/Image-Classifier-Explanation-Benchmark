@@ -1,0 +1,9 @@
+model,mode,condition,candidate,reference,paired_images,mean,ci_low,ci_high
+deit_small,deletion,fill_swap,attention_rollout,raw_attention,20,-0.035696268062680725,-0.07730567158516775,0.00492607650173515
+deit_small,deletion,primary,attention_rollout,raw_attention,50,-0.061549810947604894,-0.08906301404043743,-0.03417786711017727
+deit_small,insertion,fill_swap,attention_rollout,raw_attention,20,-0.0022793617057148517,-0.0287227218177906,0.024603948951629
+deit_small,insertion,primary,attention_rollout,raw_attention,50,-0.019086291175537593,-0.04288579850703094,0.0016472491216708578
+resnet50,deletion,fill_swap,grad_cam_plus_plus,grad_cam,20,0.001091098510047204,-0.0026046290266838546,0.004844802302405504
+resnet50,deletion,primary,grad_cam_plus_plus,grad_cam,50,-0.0014997900992629722,-0.005669812665834595,0.0029599958395096467
+resnet50,insertion,fill_swap,grad_cam_plus_plus,grad_cam,20,-0.02354651549424174,-0.03525346744978732,-0.011964318593085856
+resnet50,insertion,primary,grad_cam_plus_plus,grad_cam,50,-0.008907079960416174,-0.0181562503273838,0.0006585350562928763

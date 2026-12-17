@@ -1,0 +1,45 @@
+{
+  "phase": "2.2",
+  "checked_at_utc": "2026-12-17T06:26:20.023036+00:00",
+  "dataset": "Imagenette 320px",
+  "dataset_directory": "data/raw/imagenette2-320",
+  "archive_url": "https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-320.tgz",
+  "archive_verified_md5": "3df6f0d01a2c9592104656642f5e78a3",
+  "archive_status": "downloaded",
+  "class_index_url": "https://storage.googleapis.com/download.tensorflow.org/data/imagenet_class_index.json",
+  "class_index_verified_md5": "c2c37ea517e94d9795004a39431a14cb",
+  "class_index_status": "downloaded",
+  "class_count": 10,
+  "image_file_counts": {
+    "train": 9469,
+    "val": 3925
+  },
+  "images_by_synset": {
+    "train": {
+      "n01440764": 963,
+      "n02102040": 955,
+      "n02979186": 993,
+      "n03000684": 858,
+      "n03028079": 941,
+      "n03394916": 956,
+      "n03417042": 961,
+      "n03425413": 931,
+      "n03445777": 951,
+      "n03888257": 960
+    },
+    "val": {
+      "n01440764": 387,
+      "n02102040": 395,
+      "n02979186": 357,
+      "n03000684": 386,
+      "n03028079": 409,
+      "n03394916": 394,
+      "n03417042": 389,
+      "n03425413": 419,
+      "n03445777": 399,
+      "n03888257": 390
+    }
+  },
+  "mapping_csv": "data/manifests/imagenette_classes.csv",
+  "class_id_meaning": "Zero-based position in the 1000-class ImageNet index"
+}

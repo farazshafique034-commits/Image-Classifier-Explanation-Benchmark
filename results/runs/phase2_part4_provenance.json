@@ -1,0 +1,25 @@
+{
+  "config_sha256": "3b55846711be7d72edf0a18b646b86edbbab24bf5330b664371e9553a6d0be5d",
+  "created_utc": "2026-12-17T06:30:31.152859+00:00",
+  "development_rgb_mean_0_to_1": [
+    0.46618228385104044,
+    0.45530156593887555,
+    0.4241742087459984
+  ],
+  "manifest_sha256": {
+    "benchmark": "51a16f882f9d7a14ad01cbe0db41dd84f8b51f1dace7ed3844b597fc05bbd083",
+    "benchmark_fallback": "99ac96195a57c48ab92ecc3a3ebe0d84412f8ef3a2057454567b8d618585c097",
+    "development": "d36016683e54b4862aa1a47d44bcff333a815ccaf963ce73f0c69be444e4c070",
+    "pilot": "17feb445a8dac83d17dfd12d9b4a2432184ca126e2c23cf8ba5b079f576b9362"
+  },
+  "package_snapshot_sha256": "d51dfa3354e5f19cb0dd7990a7c94794ed61e6c78a35604b9a6a3055b92ab0d2",
+  "phase": "2.4",
+  "python_executable": "/Users/ayaz/Documents/AI375-Project19/.venv/bin/python",
+  "python_version": "3.12.10",
+  "sample_counts": {
+    "benchmark": 50,
+    "benchmark_fallback": 20,
+    "development": 100,
+    "pilot": 10
+  }
+}

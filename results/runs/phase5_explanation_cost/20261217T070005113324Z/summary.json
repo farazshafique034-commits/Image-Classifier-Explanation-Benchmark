@@ -1,0 +1,137 @@
+{
+  "config_sha256": "3b55846711be7d72edf0a18b646b86edbbab24bf5330b664371e9553a6d0be5d",
+  "curve_batch_size": 8,
+  "memory_snapshots": {
+    "deit_small": {
+      "device": "mps",
+      "fallback_reason": null,
+      "model_loaded": {
+        "accelerator_tensor_bytes": 97807872,
+        "process_rss_bytes": 517193728
+      },
+      "profiling_finished": {
+        "accelerator_tensor_bytes": 98409984,
+        "process_rss_bytes": 525172736
+      }
+    },
+    "resnet50": {
+      "device": "mps",
+      "fallback_reason": null,
+      "model_loaded": {
+        "accelerator_tensor_bytes": 102519808,
+        "process_rss_bytes": 794771456
+      },
+      "profiling_finished": {
+        "accelerator_tensor_bytes": 103121920,
+        "process_rss_bytes": 612155392
+      }
+    }
+  },
+  "pilot_images": 10,
+  "pilot_manifest_sha256": "17feb445a8dac83d17dfd12d9b4a2432184ca126e2c23cf8ba5b079f576b9362",
+  "source_baseline": "results/runs/phase3_baseline/5a0558b68579ada4/summary.json",
+  "source_study": "results/runs/phase5_faithfulness/20261217T065555636374Z/summary.json",
+  "timing_summary": [
+    {
+      "device": "mps",
+      "median_ms": 68.2458335,
+      "method": "attention_rollout",
+      "mode": "deletion",
+      "model": "deit_small",
+      "p90_ms": 68.772342,
+      "samples": 10,
+      "stage": "full_curve"
+    },
+    {
+      "device": "mps",
+      "median_ms": 67.02479199999999,
+      "method": "attention_rollout",
+      "mode": "insertion",
+      "model": "deit_small",
+      "p90_ms": 68.3604423,
+      "samples": 10,
+      "stage": "full_curve"
+    },
+    {
+      "device": "mps",
+      "median_ms": 68.5013125,
+      "method": "raw_attention",
+      "mode": "deletion",
+      "model": "deit_small",
+      "p90_ms": 69.01215810000001,
+      "samples": 10,
+      "stage": "full_curve"
+    },
+    {
+      "device": "mps",
+      "median_ms": 67.01810449999999,
+      "method": "raw_attention",
+      "mode": "insertion",
+      "model": "deit_small",
+      "p90_ms": 67.30428280000001,
+      "samples": 10,
+      "stage": "full_curve"
+    },
+    {
+      "device": "mps",
+      "median_ms": 30.7003745,
+      "method": "raw_attention + attention_rollout",
+      "mode": "both_maps",
+      "model": "deit_small",
+      "p90_ms": 31.2067753,
+      "samples": 10,
+      "stage": "map_generation"
+    },
+    {
+      "device": "mps",
+      "median_ms": 89.858938,
+      "method": "grad_cam",
+      "mode": "deletion",
+      "model": "resnet50",
+      "p90_ms": 90.2672205,
+      "samples": 10,
+      "stage": "full_curve"
+    },
+    {
+      "device": "mps",
+      "median_ms": 88.6843955,
+      "method": "grad_cam",
+      "mode": "insertion",
+      "model": "resnet50",
+      "p90_ms": 89.0528827,
+      "samples": 10,
+      "stage": "full_curve"
+    },
+    {
+      "device": "mps",
+      "median_ms": 90.9851045,
+      "method": "grad_cam_plus_plus",
+      "mode": "deletion",
+      "model": "resnet50",
+      "p90_ms": 92.2299878,
+      "samples": 10,
+      "stage": "full_curve"
+    },
+    {
+      "device": "mps",
+      "median_ms": 89.2383955,
+      "method": "grad_cam_plus_plus",
+      "mode": "insertion",
+      "model": "resnet50",
+      "p90_ms": 90.1408586,
+      "samples": 10,
+      "stage": "full_curve"
+    },
+    {
+      "device": "mps",
+      "median_ms": 15.076708499999999,
+      "method": "grad_cam + grad_cam_plus_plus",
+      "mode": "both_maps",
+      "model": "resnet50",
+      "p90_ms": 15.995121499999998,
+      "samples": 10,
+      "stage": "map_generation"
+    }
+  ],
+  "warmups_per_operation": 1
+}

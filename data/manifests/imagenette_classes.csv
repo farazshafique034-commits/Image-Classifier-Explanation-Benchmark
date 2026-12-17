@@ -1,0 +1,11 @@
+synset,imagenet_index,label,train_images,val_images
+n01440764,0,tench,963,387
+n02102040,217,English springer,955,395
+n02979186,482,cassette player,993,357
+n03000684,491,chain saw,858,386
+n03028079,497,church,941,409
+n03394916,566,French horn,956,394
+n03417042,569,garbage truck,961,389
+n03425413,571,gas pump,931,419
+n03445777,574,golf ball,951,399
+n03888257,701,parachute,960,390

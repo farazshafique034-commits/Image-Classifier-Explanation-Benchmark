@@ -1,0 +1,16 @@
+{
+  "checkpoint": "deit_small_patch16_224.fb_in1k",
+  "config_sha256": "3b55846711be7d72edf0a18b646b86edbbab24bf5330b664371e9553a6d0be5d",
+  "device": "mps",
+  "fallback_reason": null,
+  "map_index": "results/runs/phase4_deit/20261217T064328132346Z/map_index.csv",
+  "maps_saved": 20,
+  "max_explicit_attention_logit_difference": 6.67572021484375e-06,
+  "model": "deit_small",
+  "pilot_images": 10,
+  "pilot_manifest_sha256": "17feb445a8dac83d17dfd12d9b4a2432184ca126e2c23cf8ba5b079f576b9362",
+  "run_id": "20261217T064328132346Z",
+  "source_baseline": "results/runs/phase3_baseline/5a0558b68579ada4/summary.json",
+  "target_policy": "class_independent_map_with_original_top1_reference",
+  "timm_version": "1.0.32"
+}

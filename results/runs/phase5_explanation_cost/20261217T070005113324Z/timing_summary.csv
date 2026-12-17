@@ -1,0 +1,11 @@
+model,device,stage,method,mode,samples,median_ms,p90_ms
+deit_small,mps,full_curve,attention_rollout,deletion,10,68.2458335,68.772342
+deit_small,mps,full_curve,attention_rollout,insertion,10,67.02479199999999,68.3604423
+deit_small,mps,full_curve,raw_attention,deletion,10,68.5013125,69.01215810000001
+deit_small,mps,full_curve,raw_attention,insertion,10,67.01810449999999,67.30428280000001
+deit_small,mps,map_generation,raw_attention + attention_rollout,both_maps,10,30.7003745,31.2067753
+resnet50,mps,full_curve,grad_cam,deletion,10,89.858938,90.2672205
+resnet50,mps,full_curve,grad_cam,insertion,10,88.6843955,89.0528827
+resnet50,mps,full_curve,grad_cam_plus_plus,deletion,10,90.9851045,92.2299878
+resnet50,mps,full_curve,grad_cam_plus_plus,insertion,10,89.2383955,90.1408586
+resnet50,mps,map_generation,grad_cam + grad_cam_plus_plus,both_maps,10,15.076708499999999,15.995121499999998
