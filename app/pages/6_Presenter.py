@@ -1,5 +1,7 @@
 """A compact presentation view backed by the saved evidence."""
 
+from pathlib import Path as _ICEBPath
+
 import pandas as pd
 import streamlit as st
 
@@ -30,7 +32,7 @@ if step == "Region experiment":
         st.caption(f"{demo['patches_per_region']} patches per region · Development mean color")
     else:
         st.info("Run the local demo preflight to prepare the saved golf-ball example.")
-    st.page_link("pages/3_Experiment_Lab.py", label="Open the live Experiment Lab")
+    st.page_link((_ICEBPath(__file__).resolve().parents[1] / "pages/3_Experiment_Lab.py"), label="Open the live Experiment Lab")
 
 elif step == "Benchmark finding":
     study = evidence.study
@@ -50,7 +52,7 @@ elif step == "Benchmark finding":
     st.caption(f"Positive values favor {candidate}. Negative values favor {reference}.")
     st.image(str(evidence.study_path.with_name("paired_differences.png")),
              caption="Image-level effects and paired intervals.")
-    st.page_link("pages/4_Benchmark_Dashboard.py", label="Open the full benchmark")
+    st.page_link((_ICEBPath(__file__).resolve().parents[1] / "pages/4_Benchmark_Dashboard.py"), label="Open the full benchmark")
 
 else:
     if audit and demo:
@@ -59,7 +61,7 @@ else:
         st.caption(f"Preflight time (UTC) {demo['checked_at_utc']}")
     else:
         st.info("A current audit and demo preflight are required for this verification view.")
-    st.page_link("pages/5_Failures_and_Sanity_Checks.py", label="Review failure cases")
+    st.page_link((_ICEBPath(__file__).resolve().parents[1] / "pages/5_Failures_and_Sanity_Checks.py"), label="Review failure cases")
 
 st.download_button("Download evidence bundle", evidence_zip(evidence),
                    file_name="AI375_Project19_evidence.zip", mime="application/zip")
