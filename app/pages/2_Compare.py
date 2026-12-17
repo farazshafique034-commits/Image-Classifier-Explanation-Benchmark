@@ -19,6 +19,10 @@ from app.services.compare_terrain import (
 from app.services.explain_views import colored_maps
 from app.services.models import METHODS, explain_case, imagenet_labels, session_case
 from app.services.results import METHOD_NAMES, MODEL_NAMES
+from app.services.target_selection import (
+    AUTO, choose_target, published_explanation, ranked_classes,
+    selection_namespace, show_inherited_scope, upload_context,
+)
 
 
 LOGGER = logging.getLogger(__name__)
@@ -41,30 +45,20 @@ def read_pilot(config):
     return (ROOT / samples[selected]["relative_path"]).read_bytes()
 
 
-def explain_input():
-    active = st.session_state.get("active_explanation")
-    record = st.session_state.get("_vel_explain_case")
-    if not active or not record:
-        return None
-    case = record[1]
-    if case["key"] != active["case_key"] or case["image_hash"] != active["image_hash"]:
-        return None
-    return active, case
-
-
 def choose_case(config):
-    handoff = explain_input()
-    sources = ["Pilot sample", "Upload"] + (["Last image from Explain"] if handoff else [])
+    handoff = published_explanation(st.session_state)
+    sources = (["Last image from Explain"] if handoff else []) + ["Pilot sample", "Upload"]
     source = st.radio("Image source", sources, horizontal=True)
 
     if source == "Last image from Explain":
         active, case = handoff
         model, checkpoint = active["model"], active["checkpoint"]
-        target_default = int(active["target_index"])
-        request = ("explain", case["key"], case["device"], checkpoint)
+        show_inherited_scope(st, active)
+        target_default = None if active.get("target_mode") == AUTO else int(active["target_index"])
+        request = ("explain", case["key"], case["device"], checkpoint, target_default)
         cache = st.session_state.get(CACHE_KEY)
         if not cache or cache["request"] != request:
-            cache = {"request": request, "case": dict(case), "maps": {}}
+            cache = {"request": request, "case": dict(case, maps=dict(case["maps"])), "maps": {}}
             st.session_state[CACHE_KEY] = cache
         return cache, model, checkpoint, target_default
 
@@ -78,18 +72,24 @@ def choose_case(config):
     else:
         upload = st.file_uploader("JPEG, PNG, or WebP", type=["jpg", "jpeg", "png", "webp"])
         if upload is None:
+            selection_namespace(st.session_state, "compare_target", None)
+            selection_namespace(st.session_state, "compare_input", None)
             st.info("Choose an image to compare its explanations.")
             st.stop()
         contents = upload.getvalue()
 
-    request = (sha256(contents).hexdigest(), model, checkpoint, requested)
+    request = (source, sha256(contents).hexdigest(), model, checkpoint, requested)
+    input_key = selection_namespace(st.session_state, "compare_input", request)
+    _, can_continue = upload_context(st, input_key, source_kind=source)
+    if not can_continue:
+        st.stop()
     cache = st.session_state.get(CACHE_KEY)
     if not cache or cache["request"] != request:
         with st.spinner("Preparing the image and classifier…"):
             case = session_case(contents, model, checkpoint, requested)
         cache = {"request": request, "case": case, "maps": {}}
         st.session_state[CACHE_KEY] = cache
-    return cache, model, checkpoint, int(np.argmax(cache["case"]["probabilities"]))
+    return cache, model, checkpoint, None
 
 
 def matched_maps(cache, requests, patch_size):
@@ -115,16 +115,12 @@ def matched_maps(cache, requests, patch_size):
     raise RuntimeError("The backend changed while preparing the comparison. Choose CPU and retry.")
 
 
-def choose_targets(cache, model, labels, target_default, key):
+def choose_targets(cache, model, labels, imported, key):
     methods = METHODS[model]
+    probabilities = cache["case"]["probabilities"]
     mode = st.radio("Compare", ("Methods", "Targets"), horizontal=True, key=f"compare_mode_{key}")
-    ids = list(range(len(labels)))
-    target_label = lambda index: f"{labels[index]} · {index}"
     if mode == "Methods":
-        target = st.selectbox(
-            "Fixed target", ids, index=target_default, format_func=target_label,
-            key=f"compare_fixed_target_{key}",
-        )
+        target = choose_target(st, labels, probabilities, f"{key}_fixed", imported=imported)
         left, right = st.columns(2)
         first = left.selectbox(
             "Left method", methods, format_func=METHOD_NAMES.__getitem__,
@@ -136,27 +132,21 @@ def choose_targets(cache, model, labels, target_default, key):
             st.stop()
         second = right.selectbox(
             "Right method", options, format_func=METHOD_NAMES.__getitem__,
-            key=f"compare_right_method_{key}",
+            key=f"compare_right_method_{key}_{first}",
         )
-        return (target, first), (target, second)
+        return (target.index, first), (target.index, second)
 
     method = st.selectbox(
         "Fixed method", methods, format_func=METHOD_NAMES.__getitem__,
         key=f"compare_fixed_method_{key}",
     )
     left, right = st.columns(2)
-    first = left.selectbox(
-        "Left target", ids, index=target_default, format_func=target_label,
-        key=f"compare_left_target_{key}",
+    first = choose_target(left, labels, probabilities, f"{key}_left", title="Left target", imported=imported)
+    second = choose_target(
+        right, labels, probabilities, f"{key}_right_{first.index}", title="Right target",
+        excluded=(first.index,),
     )
-    choices = [index for index in ids if index != first]
-    probabilities = cache["case"]["probabilities"]
-    next_prediction = max(choices, key=lambda index: float(probabilities[index]))
-    second = right.selectbox(
-        "Right target", choices, index=choices.index(next_prediction),
-        format_func=target_label, key=f"compare_right_target_{key}",
-    )
-    return (first, method), (second, method)
+    return (first.index, method), (second.index, method)
 
 
 def gauge(value, title, interval, ticks, suffix=""):
@@ -271,7 +261,9 @@ def main():
 
     case = cache["case"]
     key = stable_hash({"image": case["image_hash"], "model": model, "checkpoint": checkpoint})[:16]
-    requests = choose_targets(cache, model, labels, default_target, key)
+    backend = case["device"]
+    target_key = selection_namespace(st.session_state, "compare_target", (cache["request"], backend))
+    requests = choose_targets(cache, model, labels, default_target, target_key)
     patch_size = config["evaluation"]["patch_size"]
 
     try:
@@ -285,16 +277,21 @@ def main():
         st.error(f"Could not prepare both explanations. {error}")
         return
 
+    if case["device"] != backend:
+        st.rerun()
     if case.get("fallback_message"):
         st.warning(case["fallback_message"])
-    titles = tuple(f"{METHOD_NAMES[method]} · {labels[target]}" for target, method in requests)
     if model == "deit_small":
+        titles = tuple(METHOD_NAMES[method] for _, method in requests)
         st.caption("Raw attention and rollout are class-independent for a fixed image and network.")
+    else:
+        titles = tuple(f"{METHOD_NAMES[method]} · {labels[target]}" for target, method in requests)
     st.caption(f"{MODEL_NAMES[model]} · {checkpoint} · {case['device'].upper()} · {shape[0]} × {shape[1]} scoring grid")
-    st.caption("Agreement and probabilities below describe this image.")
     scores = case["probabilities"]
+    top = ranked_classes(scores)[0]
+    st.caption(f"Top ImageNet prediction: {labels[top]} ({scores[top]:.2%} model score)")
     st.caption(" · ".join(
-        f"{labels[target]} probability {scores[target]:.2%}"
+        f"Selected target: {labels[target]} ({scores[target]:.2%} model score)"
         for target in dict.fromkeys(target for target, _ in requests)
     ))
 

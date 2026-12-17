@@ -17,6 +17,7 @@ import streamlit as st
 from ai375.config import ROOT, load_config, stable_hash
 from ai375.data import load_rgb, model_crop
 from app.services.case_replay import show_case_replay
+from app.services.target_selection import published_explanation, show_inherited_scope
 from app.services.experiment_lab import (
     FILL_LABELS, circular_patches, evidence_png, make_fill, mark_regions,
     masked_image, score_case_images,
@@ -314,18 +315,24 @@ def main():
     config_hash = stable_hash(config)
     evaluation = config["evaluation"]
     patch_size = evaluation["patch_size"]
-    active = st.session_state.get("active_explanation")
+    published = published_explanation(st.session_state)
+    active = published[0] if published else None
+    try:
+        active_id = case_context(active, patch_size)[0] if active else "pilot"
+    except (KeyError, ValueError) as error:
+        st.info(f"The last Explain case is no longer compatible with this grid. {error}")
+        active, active_id = None, "pilot"
     handoff = receive_handoff(active, patch_size)
 
     region_tab, replay_tab, archive_tab = st.tabs(("A/B region test", "Case replay", "Saved A/B runs"))
     with archive_tab:
         show_saved_runs()
 
-    available_sources = [PILOT_SOURCE] + ([EXPLAIN_SOURCE] if active else [])
+    available_sources = ([EXPLAIN_SOURCE] if active else []) + [PILOT_SOURCE]
     with region_tab:
         source = st.radio(
-            "Case source", available_sources, index=1 if handoff else 0, horizontal=True,
-            key=f"lab_source_{handoff['id'] if handoff else 'manual'}",
+            "Case source", available_sources, horizontal=True,
+            key=f"lab_source_{active_id}_{handoff['id'] if handoff else 'manual'}",
         )
         preset = source == PILOT_SOURCE
         try:
@@ -347,9 +354,13 @@ def main():
             f"Fixed target · {case['target_label']}  |  {MODEL_NAMES[case['model']]}  |  "
             f"checkpoint {case['checkpoint']}"
         )
+        if not preset:
+            show_inherited_scope(st, case)
         show_regions(case, case_id, side, config, config_hash, fill_rgb, preset, None if preset else handoff)
 
     with replay_tab:
+        if not preset:
+            show_inherited_scope(st, case)
         show_case_replay(case, case_id, side, evaluation, fill_rgb, config_hash)
 
 

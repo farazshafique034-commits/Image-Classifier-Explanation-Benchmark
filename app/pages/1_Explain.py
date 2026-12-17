@@ -21,6 +21,10 @@ from app.services.patch_handoff import (
 from app.services.relief_picker import show_relief_picker
 from app.services.results import METHOD_NAMES, MODEL_NAMES
 from app.services.saliency_relief import CAMERAS, CHART_HEIGHT, MODES, make_relief, orbit_html
+from app.services.target_selection import (
+    choose_target, discard_explanation, publish_explanation, ranked_classes,
+    selection_namespace, upload_context,
+)
 
 
 LOGGER = logging.getLogger(__name__)
@@ -34,17 +38,22 @@ def read_image(config):
     if source == "Upload":
         upload = st.file_uploader("JPEG, PNG, or WebP", type=["jpg", "jpeg", "png", "webp"])
         if upload is None:
+            discard_explanation(st.session_state)
+            selection_namespace(st.session_state, "explain_input", None)
+            st.info("Choose an image to explain.")
             st.stop()
-        return upload.getvalue()
+        return source, upload.getvalue()
 
     manifest_path = ROOT / config["data"]["manifest_dir"] / "pilot.csv"
     try:
         with manifest_path.open(encoding="utf-8", newline="") as manifest:
             samples = {row["image_id"]: row for row in csv.DictReader(manifest)}
     except (OSError, KeyError, csv.Error) as error:
+        discard_explanation(st.session_state)
         st.error(f"Could not read the pilot manifest. {error}")
         st.stop()
     if not samples:
+        discard_explanation(st.session_state)
         st.error("The pilot manifest has no images.")
         st.stop()
 
@@ -59,8 +68,9 @@ def read_image(config):
         format_func=lambda image_id: samples[image_id]["label"],
     )
     try:
-        return (ROOT / samples[selected_sample]["relative_path"]).read_bytes()
+        return source, (ROOT / samples[selected_sample]["relative_path"]).read_bytes()
     except (OSError, KeyError) as error:
+        discard_explanation(st.session_state)
         st.error(f"Could not open this pilot sample. {error}")
         st.stop()
 
@@ -337,26 +347,37 @@ def main():
     controls, inspection, relief = st.columns([1.05, 1.25, 1.55], gap="medium")
     with controls:
         st.subheader("Image and model")
-        contents = read_image(config)
+        source_kind, contents = read_image(config)
         model_name = st.selectbox("Model", tuple(METHODS), format_func=MODEL_NAMES.__getitem__)
         requested = st.selectbox("Device", devices, format_func=DEVICE_NAMES.__getitem__)
         checkpoint = config["models"][model_name]["checkpoint"]
+        request_key = (sha256(contents).hexdigest(), model_name, checkpoint, requested)
+        state = st.session_state
+        current = state.get("active_explanation") or {}
+        if current.get("case_key") != request_key or current.get("source_kind") != source_kind:
+            discard_explanation(state)
+        context_key = selection_namespace(state, "explain_input", (source_kind, request_key))
+        input_context, can_continue = upload_context(st, context_key, source_kind=source_kind)
+        if not can_continue:
+            discard_explanation(state)
+            st.stop()
         try:
             with st.spinner("Preparing the image and model…"):
                 labels = imagenet_labels()
                 case = get_case(st.session_state, contents, model_name, checkpoint, requested)
         except Exception as error:
+            discard_explanation(state)
             LOGGER.exception("Prediction failed")
             st.error(f"Prediction could not be computed. {error}")
             st.stop()
 
         probabilities = case["probabilities"]
         case_key = sha256(repr(case["key"]).encode()).hexdigest()[:16]
-        top_class = int(probabilities.argmax())
-        target = st.selectbox(
-            "Target class", list(range(len(labels))), index=top_class,
-            format_func=lambda index: f"{labels[index]} · {index}", key=f"target_{case_key}",
-        )
+        top_class = ranked_classes(probabilities)[0]
+        target_key = selection_namespace(state, "explain_target", (context_key, case["device"]))
+        selected_target = choose_target(st, labels, probabilities, target_key, title="Explanation target")
+        target = selected_target.index
+        backend = case["device"]
         method = st.selectbox(
             "Explanation", METHODS[model_name], format_func=METHOD_NAMES.__getitem__,
             key=f"explanation_{model_name}",
@@ -368,24 +389,32 @@ def main():
             with st.spinner("Generating the explanation…"):
                 prepared = get_explanation(st.session_state, case, target, method, patch_size)
         except Exception as error:
+            discard_explanation(state)
             LOGGER.exception("Explanation failed")
             st.error(f"Explanation could not be computed. {error}")
             st.stop()
+
+        # The CPU fallback rescored the image. Re-select against those probabilities.
+        if case["device"] != backend:
+            discard_explanation(state)
+            st.rerun()
 
         if case.get("fallback_message"):
             st.warning(case["fallback_message"])
             if case.get("fallback_detail"):
                 with st.expander("Device details"):
                     st.code(case["fallback_detail"], language="text")
-        st.metric("Top prediction", labels[top_class])
-        st.metric(f"Score for {labels[target]}", f"{probabilities[target]:.2%}")
+        st.metric("Top ImageNet prediction", labels[top_class])
+        st.caption(f"Model score for top prediction: {probabilities[top_class]:.2%}")
+        st.metric("Explanation target", labels[target])
+        st.caption(f"Model score for selected target: {probabilities[target]:.2%}")
         st.caption(f"{MODEL_NAMES[model_name]} · {case['device'].upper()} · {checkpoint}")
         if model_name == "deit_small":
             st.caption("DeiT attention depends on the image. Switching the target changes the probability shown.")
 
     crop = case["crop"]
     shown_crop = grayscale_preview(crop) if gray else crop
-    view_key = f"{case_key}_{target}_{method}_{patch_size}"
+    view_key = f"{case_key}_{case['device']}_{target}_{method}_{patch_size}"
     with inspection:
         st.subheader("Inspect a patch")
         crop_tab, heatmap_tab = st.tabs(("Model crop", "Heatmap and export"))
@@ -401,8 +430,10 @@ def main():
             "device": case["device"], "target_index": target, "target_label": labels[target],
             "method": method, "patch_size": patch_size, "selected_patch": selected,
             "prepared": prepared, "crop": crop, "image_hash": case["image_hash"],
+            "target_mode": selected_target.mode, "source_kind": source_kind,
+            "input_context": input_context,
         }
-        st.session_state["active_explanation"] = active
+        publish_explanation(state, active)
         _show_ab_controls(active)
 
     with relief:
